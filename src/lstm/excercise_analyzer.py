@@ -12,7 +12,7 @@ import torch.nn as nn
 from pathlib import Path
 from collections import deque
 from extract_biomechanical_features import extract_biomechanical_features_sequence
-from lstm.train_classifier import ExerciseClassifier
+from train_classifier import ExerciseClassifier
 from analyze_form import compare_with_reference, format_analysis_report
 
 
@@ -67,8 +67,10 @@ def interpolate_landmarks(landmarks_array):
 def load_lstm_model():
     """Wczytuje LSTM model i label encoder"""
 
-    model_path = 'best_improved_classifier_hybrid.pth'
-    encoder_path = 'improved_label_encoder_hybrid.pkl'
+    # Ścieżki względem katalogu głównego projektu
+    project_root = Path(__file__).parent.parent.parent
+    model_path = project_root / 'models' / 'best_improved_classifier_hybrid.pth'
+    encoder_path = project_root / 'models' / 'improved_label_encoder_hybrid.pkl'
 
     print(f"Wczytywanie modelu LSTM ")
 
@@ -385,7 +387,7 @@ def analyze_video_lstm(video_path, max_frames=300):
     return result
 
 
-def analyze_video_with_form(video_path, max_frames=300, reference_file='exercise_references.pkl'):
+def analyze_video_with_form(video_path, max_frames=300, reference_file=None):
     """
     Analizuje wideo: rozpoznaje cwiczenie + analizuje forme
     """
@@ -398,6 +400,11 @@ def analyze_video_with_form(video_path, max_frames=300, reference_file='exercise
     # 2. Analiza formy
 
     print("ANALIZA FORMY CWICZENIA")
+
+    # Domyślna ścieżka do pliku referencyjnego
+    if reference_file is None:
+        project_root = Path(__file__).parent.parent.parent
+        reference_file = project_root / 'data' / 'references' / 'exercise_references.pkl'
 
     if not Path(reference_file).exists():
         print(f"\nBLAD: Brak pliku referencyjnego: {reference_file}")

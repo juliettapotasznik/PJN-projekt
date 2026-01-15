@@ -2,9 +2,12 @@
 Analiza formy cwiczenia - porownanie z referencjami
 """
 
+import sys
+from pathlib import Path
 import numpy as np
 import pickle
-from pathlib import Path
+
+sys.path.append(str(Path(__file__).parent.parent / 'reference'))
 from create_reference_dataset import calculate_reference_biomechanics
 
 
@@ -105,6 +108,11 @@ def compare_with_reference(user_landmarks, exercise_name, reference_file='exerci
 
     for pos_name in ref_metrics['positions'].keys():
         ref_stats = ref_metrics['positions'][pos_name]
+
+        # sprawdzanie czy user_metrics ma ten klucz 
+        if pos_name not in user_metrics['positions']:
+            continue
+
         user_stats = user_metrics['positions'][pos_name]
 
         mean_diff = abs(user_stats['mean'] - ref_stats['mean'])
@@ -131,9 +139,9 @@ def compare_with_reference(user_landmarks, exercise_name, reference_file='exerci
         if normalized_diff > 0.3:  # 30% zakresu
             pos_names_pl = {
                 'hip_height': 'wysokosc bioder',
-                'hand_width': 'rozstaw rak',
-                'knee_width': 'rozstaw kolan',
-                'ankle_width': 'rozstaw kostek'
+                'stance_width': 'rozstaw nog',
+                'arm_span': 'rozpiętość ramion',
+                'shoulder_height': 'wysokość ramion'
             }
 
             pos_pl = pos_names_pl.get(pos_name, pos_name)
