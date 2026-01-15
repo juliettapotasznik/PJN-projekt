@@ -1,0 +1,175 @@
+# ============================================================================
+# PYTHON
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+virtualenv/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# ============================================================================
+# IDEs & EDITORS
+# ============================================================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Spyder
+.spyderproject
+.spyproject
+
+# ============================================================================
+# MACHINE LEARNING & DATA
+# ============================================================================
+# Model files (wytrenowane modele)
+*.pth
+*.pt
+*.h5
+*.hdf5
+*.ckpt
+*.pb
+*.onnx
+
+# Pickle files (datasety, encodery)
+*.pkl
+*.pickle
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+
+#Image files (opcjonalnie - odkomentuj jeśli masz dużo zdjęć)
+*.jpg
+*.jpeg
+*.png
+
+# Numpy arrays
+*.npy
+*.npz
+
+# Data directories
+data/raw/
+data/processed/mediapipe_landmarks/
+data/processed/pose_landmarks/
+data/processed/preprocessed_dataset/
+data/references/good_form_dataset/
+data/references/reference_landmarks/
+# Results (wykresy, raporty)
+results/*.png
+results/*.txt
+results/*.json
+
+# Checkpoints
+checkpoints/
+*.checkpoint
+
+# TensorBoard logs
+runs/
+logs/
+tb_logs/
+
+# Weights & Biases
+wandb/
+
+# MLflow
+mlruns/
+
+# ============================================================================
+# OS FILES
+# ============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# ============================================================================
+# TEMPORARY FILES
+# ============================================================================
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.~*
+
+# ============================================================================
+# LOGS
+# ============================================================================
+*.log
+*.out
+*.err
+
+# ============================================================================
+# ENVIRONMENT VARIABLES
+# ============================================================================
+.env
+.env.local
+.env.*.local
+
+# ============================================================================
+# OLLAMA / LLM
+# ============================================================================
+# Modele Ollama są przechowywane lokalnie, nie w repozytorium

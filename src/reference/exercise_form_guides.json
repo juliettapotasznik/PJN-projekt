@@ -1,0 +1,225 @@
+{
+  "squat": {
+    "description": "Przysiad z pełnym zakresem ruchu - podstawowe ćwiczenie na nogi",
+    "ideal_form": {
+      "knee_angle": "80-90° w dolnym punkcie (pełny zakres ruchu)",
+      "hip_angle": "80-90° w dolnym punkcie",
+      "torso_angle": "30-40° pochylenia do przodu (lekki pochył)",
+      "stance": "stopy na szerokość bioder",
+      "symmetry": "równomierne obciążenie obu nóg",
+      "depth": "biodra poniżej kolan w dolnym punkcie"
+    },
+    "common_mistakes": [
+      "Za płytki przysiad (kolana >100°) - niewykorzystany pełny zakres ruchu",
+      "Kolana wchodzą do środka (valgus collapse)",
+      "Pięty odrywają się od podłoża",
+      "Tułów zbyt pionowy lub za bardzo pochylony",
+      "Brak kontroli w fazie ekscentrycznej",
+      "Nierównomierne obciążenie nóg"
+    ],
+    "tips": [
+      "Wyobraź sobie że siadasz na niskim krześle",
+      "Kolana powinny być nad stopami, nie przed nimi",
+      "Trzymaj klatkę piersiową wyprostowaną",
+      "Patrz lekko w górę, nie w dół",
+      "Oddychaj: wdech w dół, wydech w górę"
+    ]
+  },
+
+  "pushup": {
+    "description": "Pompka - klasyczne ćwiczenie na klatkę i triceps",
+    "ideal_form": {
+      "elbow_angle": "80-90° w dolnym punkcie (pełna amplituda)",
+      "torso_angle": "85-95° (ciało prawie poziomo, prosta linia)",
+      "hand_width": "nieco szerzej niż szerokość barków",
+      "body_line": "prosta linia od głowy przez biodra do stóp",
+      "elbow_position": "łokcie pod kątem 45° do ciała"
+    },
+    "common_mistakes": [
+      "Biodra opadają (lordoza) lub wystają (piking)",
+      "Za wąski lub za szeroki uchwyt",
+      "Niepełny zakres ruchu (nie dotykanie klatką podłogi)",
+      "Głowa opada lub zadarta za wysoko",
+      "Łokcie za szeroko (90° od ciała)",
+      "Brak napięcia core"
+    ],
+    "tips": [
+      "Napnij mięśnie brzucha aby utrzymać prostą linię ciała",
+      "Łokcie pod kątem 45° do ciała (nie 90°)",
+      "Klatka powinna prawie dotknąć podłogi",
+      "Wyobraź sobie że pchasz podłogę od siebie",
+      "Stabilne łopatki - nie pozwól im odstać"
+    ]
+  },
+
+  "bench_press": {
+    "description": "Wyciskanie sztangi leżąc - podstawowe ćwiczenie na klatkę",
+    "ideal_form": {
+      "elbow_angle": "80-90° w dolnym punkcie",
+      "bar_path": "prostopadła do podłoża, nad środkiem klatki piersiowej",
+      "shoulder_position": "ściągnięte łopatki (retraction)",
+      "feet": "stabilnie na podłodze przez cały ruch",
+      "grip_width": "nieco szerzej niż szerokość barków",
+      "arch": "naturalne wygięcie dolnej części pleców"
+    },
+    "common_mistakes": [
+      "Sztanga opada za wysoko (nad szyją zamiast nad klatką)",
+      "Łokcie za szeroko (>90° od ciała)",
+      "Brak stabilności łopatek (nie ściągnięte)",
+      "Stopy niestabilne lub odrywają się od podłogi",
+      "Odbijanie sztangi od klatki",
+      "Nierówne wyciskanie (asymetria)"
+    ],
+    "tips": [
+      "Ściągnij łopatki jakbyś chciał między nimi zmieścić ołówek",
+      "Sztanga powinna opadać na środek klatki, nie na szyję",
+      "Stopy całą powierzchnią na podłodze",
+      "Kontrolowany ruch w dół, eksplozywny w górę",
+      "Łokcie pod kątem ~45° od ciała"
+    ]
+  },
+
+  "bench press": {
+    "description": "Wyciskanie sztangi leżąc - podstawowe ćwiczenie na klatkę",
+    "ideal_form": {
+      "elbow_angle": "80-90° w dolnym punkcie",
+      "bar_path": "prostopadła do podłoża, nad środkiem klatki",
+      "shoulder_position": "ściągnięte łopatki",
+      "feet": "stabilnie na podłodze"
+    },
+    "common_mistakes": [
+      "Łokcie za szeroko",
+      "Brak stabilności łopatek",
+      "Nierówne wyciskanie"
+    ]
+  },
+
+  "deadlift": {
+    "description": "Martwy ciąg - kompleksowe ćwiczenie angażujące całe ciało",
+    "ideal_form": {
+      "hip_angle": "100-120° na starcie (biodra wyżej niż kolana)",
+      "torso_angle": "30-45° pochylenia",
+      "back": "prosta, naturalna krzywizna (neutralny kręgosłup)",
+      "grip": "na szerokość bioder lub ramion",
+      "head": "neutralna pozycja (przedłużenie kręgosłupa)",
+      "bar_position": "blisko goleni przez cały ruch"
+    },
+    "common_mistakes": [
+      "Zaokrąglone plecy (flexion kręgosłupa)",
+      "Sztanga za daleko od ciała",
+      "Biodra za wysoko (stiff-leg) lub za nisko (squat)",
+      "Szarpanie sztangi zamiast płynnego podnoszenia",
+      "Hyperextension w górze (przeprost)",
+      "Ramiona nie prostopadłe do podłoża"
+    ],
+    "tips": [
+      "Sztanga powinna jechać blisko goleni i ud",
+      "Traktuj to jak pchanie podłogi nogami, nie ciągnięcie plecami",
+      "Napnij plecy przed startem - 'zegnij sztangę'",
+      "Biodra i ramiona powinny podnosić się jednocześnie",
+      "Wydech przy przejściu przez najtrudniejszy punkt"
+    ]
+  },
+
+  "plank": {
+    "description": "Deska - statyczne ćwiczenie wzmacniające core",
+    "ideal_form": {
+      "body_line": "prosta linia od głowy przez biodra do stóp",
+      "elbow_position": "dokładnie pod barkami",
+      "torso_angle": "90° do podłoża (ciało poziomo)",
+      "core": "napięte mięśnie brzucha (nie wstrzymuj oddechu)",
+      "head": "neutralna pozycja, patrz w podłogę"
+    },
+    "common_mistakes": [
+      "Biodra opadają (lordoza lędźwiowa)",
+      "Biodra za wysoko (piking)",
+      "Głowa opada lub zadarta za wysoko",
+      "Oddech wstrzymany (powoduje napięcie)",
+      "Łokcie za daleko przed barkami",
+      "Brak aktywacji core"
+    ],
+    "tips": [
+      "Napnij pośladki i brzuch jednocześnie",
+      "Wyobraź sobie że ktoś zaraz uderzy Cię w brzuch",
+      "Oddychaj spokojnie przez nos",
+      "Patrz w punkt ~30cm przed sobą",
+      "Jeśli biodra opadają - skróć czas trwania"
+    ]
+  },
+
+  "barbell_biceps_curl": {
+    "description": "Uginanie ramion ze sztangą - izolacja bicepsów",
+    "ideal_form": {
+      "elbow_position": "stabilne, unieruchomione przy ciele",
+      "elbow_angle": "30-40° w górnym punkcie (pełna kontrakcja), 170° w dolnym (prawie prosty)",
+      "torso": "stabilny, pionowy, bez huśtania (momentum)",
+      "wrists": "proste, neutralne (nie łamane)",
+      "range": "pełny zakres ruchu bez rwania"
+    },
+    "common_mistakes": [
+      "Huśtanie ciałem dla momentum (cheating)",
+      "Łokcie wędrują do przodu w górnym punkcie",
+      "Niepełny zakres ruchu (partial reps)",
+      "Nadgarstki łamią się (hyperextension)",
+      "Za szybkie tempo (brak kontroli)",
+      "Ramiona odrywają się od ciała"
+    ],
+    "tips": [
+      "Łokcie unieruchomione - wyobraź sobie że są przyklejone do boków",
+      "Kontrolowany ruch w dół (2-3 sekundy)",
+      "Nie waż więcej niż możesz utrzymać kontrolę",
+      "Ściśnij biceps w górnym punkcie",
+      "Wydech przy uginaniu, wdech przy opuszczaniu"
+    ]
+  },
+
+  "barbell biceps curl": {
+    "description": "Uginanie ramion ze sztangą - izolacja bicepsów",
+    "ideal_form": {
+      "elbow_position": "stabilne, przy ciele",
+      "elbow_angle": "30° w górnym punkcie, 170° w dolnym",
+      "torso": "stabilny, bez huśtania",
+      "wrists": "proste"
+    },
+    "common_mistakes": [
+      "Huśtanie ciałem",
+      "Łokcie wędrują do przodu",
+      "Niepełny zakres ruchu"
+    ]
+  },
+
+  "lateral_raise": {
+    "description": "Unoszenie ramion bokiem - izolacja środkowej części delty",
+    "ideal_form": {
+      "arm_angle": "ramiona uniesione do poziomu barków (90°)",
+      "elbow_angle": "lekko zgięte (~170°), nie proste",
+      "torso": "stabilny, lekki pochył do przodu",
+      "wrist_position": "nadgarstki lekko opuszczone (wylewanie wody)",
+      "tempo": "kontrolowane unoszenie i opuszczanie"
+    },
+    "common_mistakes": [
+      "Zbyt wysokie unoszenie (powyżej barków - przejmują trapez)",
+      "Huśtanie ciałem i momentum",
+      "Proste ramiona (nadmierny stres na łokcie)",
+      "Unoszenie barków razem z ramionami",
+      "Wewnętrzna rotacja ramienia"
+    ]
+  },
+
+  "overhead_press": {
+    "description": "Wyciskanie nad głowę - kompleksowe ćwiczenie na barki",
+    "ideal_form": {
+      "bar_path": "prostopadła do podłoża, z przodu głowy",
+      "elbow_position": "pod sztangą na starcie",
+      "torso": "napięty core, minimalne wychylenie",
+      "head_position": "głowa cofnięta gdy sztanga przechodzi",
+      "lockout": "pełne wyprostowanie ramion w górze"
+    },
+    "common_mistakes": [
+      "Nadmierne wychylenie do tyłu (lordoza)",
+      "Sztanga za głową (shoulder press)",
+      "Brak pełnego zakresu ruchu",
+      "Nierówne wyciskanie"
+    ]
+  }
+}

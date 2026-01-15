@@ -1,0 +1,2497 @@
+[
+  {
+    "video_path": "good_form\\barbell_biceps_curl\\barbell_biceps_curl_01.mp4",
+    "exercise": "barbell biceps curl",
+    "confidence": 0.9954968690872192,
+    "error": "Brak referencji dla cwiczenia: barbell biceps curl"
+  },
+  {
+    "video_path": "good_form\\barbell_biceps_curl\\barbell_biceps_curl_02.mp4",
+    "exercise": "barbell biceps curl",
+    "confidence": 0.7139299511909485,
+    "error": "Brak referencji dla cwiczenia: barbell biceps curl"
+  },
+  {
+    "video_path": "good_form\\barbell_biceps_curl\\barbell_biceps_curl_03.mp4",
+    "exercise": "barbell biceps curl",
+    "confidence": 0.9798929691314697,
+    "error": "Brak referencji dla cwiczenia: barbell biceps curl"
+  },
+  {
+    "video_path": "good_form\\barbell_biceps_curl\\barbell_biceps_curl_good.mp4",
+    "exercise": "barbell biceps curl",
+    "confidence": 0.9935763478279114,
+    "error": "Brak referencji dla cwiczenia: barbell biceps curl"
+  },
+  {
+    "video_path": "good_form\\bench_press\\bench_press_00.mp4",
+    "exercise": "bench press",
+    "confidence": 0.995205283164978,
+    "error": "Brak referencji dla cwiczenia: bench press"
+  },
+  {
+    "video_path": "good_form\\bench_press\\bench_press_01.mp4",
+    "exercise": "bench press",
+    "confidence": 0.9905125498771667,
+    "error": "Brak referencji dla cwiczenia: bench press"
+  },
+  {
+    "video_path": "good_form\\bench_press\\bench_press_02.mp4",
+    "video_name": "bench_press_02.mp4",
+    "exercise": "plank",
+    "confidence": 0.7726128101348877,
+    "num_frames": 187,
+    "analysis": {
+      "overall_score": 42.983020186694475,
+      "user_frames": 187,
+      "issues": [
+        {
+          "severity": "high",
+          "message": "lewy bark: 113.8° (powinno ~88.5°, roznica 25.3°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "prawy bark: 54.0° (powinno ~90.7°, roznica 36.7°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "lewy lokiec: 118.2° (powinno ~96.4°, roznica 21.8°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "prawy lokiec: 147.5° (powinno ~94.3°, roznica 53.1°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "lewe kolano: 70.6° (powinno ~166.7°, roznica 96.1°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "prawe kolano: 75.8° (powinno ~165.0°, roznica 89.2°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "rozstaw rak: wieksza niz reference (0.766 vs 0.301)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "asymetria barkow: 59.7° (powinno <15°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "asymetria lokci: 39.6° (powinno <15°)",
+          "aspect": "unknown"
+        }
+      ],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 113.76947879299205,
+          "ref_mean": 88.47030268696038,
+          "difference": 25.299176106031666,
+          "score": 15.669412979894448
+        },
+        "right_shoulder": {
+          "user_mean": 54.042701266585375,
+          "ref_mean": 90.72855457464067,
+          "difference": 36.68585330805529,
+          "score": 0.0
+        },
+        "left_elbow": {
+          "user_mean": 118.21504816612767,
+          "ref_mean": 96.4371623668591,
+          "difference": 21.777885799268574,
+          "score": 27.407047335771416
+        },
+        "right_elbow": {
+          "user_mean": 147.4614229735194,
+          "ref_mean": 94.34983693441794,
+          "difference": 53.11158603910147,
+          "score": 0.0
+        },
+        "left_hip": {
+          "user_mean": 143.54148699357685,
+          "ref_mean": 144.76269583484836,
+          "difference": 1.2212088412715048,
+          "score": 95.92930386242831
+        },
+        "right_hip": {
+          "user_mean": 160.3058304956613,
+          "ref_mean": 146.71858190236995,
+          "difference": 13.58724859329135,
+          "score": 54.70917135569551
+        },
+        "left_knee": {
+          "user_mean": 70.64478910440901,
+          "ref_mean": 166.72688817708865,
+          "difference": 96.08209907267964,
+          "score": 0.0
+        },
+        "right_knee": {
+          "user_mean": 75.84093162469777,
+          "ref_mean": 165.01622427486447,
+          "difference": 89.1752926501667,
+          "score": 0.0
+        },
+        "torso": {
+          "user_mean": 90.45532556693276,
+          "ref_mean": 91.77942224186714,
+          "difference": 1.3240966749343812,
+          "score": 95.5863444168854
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.5358450412750244,
+          "ref_mean": 0.5452579691990054,
+          "score": 98.80859404803101
+        },
+        "hand_width": {
+          "user_mean": 0.7657273411750793,
+          "ref_mean": 0.30100125100734226,
+          "score": 57.565791615088266
+        },
+        "knee_width": {
+          "user_mean": 0.3441636860370636,
+          "ref_mean": 0.29872372187282886,
+          "score": 89.48760058626719
+        },
+        "ankle_width": {
+          "user_mean": 0.42878812551498413,
+          "ref_mean": 0.35060120042137366,
+          "score": 83.23433169609503
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 59.72677752640664,
+          "ref_mean_diff": 5.938776379231296,
+          "score": 0.0
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 39.58217861437981,
+          "ref_mean_diff": 16.574126089735564,
+          "score": 0.0
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 18.33238583374638,
+          "ref_mean_diff": 12.52176121590437,
+          "score": 38.892047220845406
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 7.97349058295877,
+          "ref_mean_diff": 8.491319374123986,
+          "score": 73.4216980568041
+        }
+      }
+    },
+    "ollama_feedback": "\"Super, że widzę dobrą symetrię w twojej postawie! Teraz, aby wykorzystać pełnię siły Twojego ciała, proszę spróbuj poprawić pozycję ramion. Lewy bark powinien być bardziej strechowany niż jest, a prawy bardziej rozwarte. Wyobraź sobie, że trzymasz równie wysokie szklanki w obu rękach - to pomoże Ci osiągnąć idealny kształt ciała i zaangażować mięśnie brzucha.\""
+  },
+  {
+    "video_path": "good_form\\bench_press\\bench_press_03.mp4",
+    "video_name": "bench_press_03.mp4",
+    "exercise": "pushup",
+    "confidence": 0.9754225015640259,
+    "num_frames": 117,
+    "analysis": {
+      "overall_score": 58.54987549872777,
+      "user_frames": 117,
+      "issues": [
+        {
+          "severity": "medium",
+          "message": "asymetria barkow: 28.5° (powinno <15°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "asymetria lokci: 32.9° (powinno <15°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "asymetria bioder: 31.4° (powinno <15°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "asymetria kolan: 31.7° (powinno <15°)",
+          "aspect": "unknown"
+        }
+      ],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 46.08334053222251,
+          "ref_mean": 51.25463160633217,
+          "difference": 5.171291074109661,
+          "score": 82.76236308630112
+        },
+        "right_shoulder": {
+          "user_mean": 72.91378879029146,
+          "ref_mean": 60.507979336788544,
+          "difference": 12.405809453502918,
+          "score": 58.64730182165694
+        },
+        "left_elbow": {
+          "user_mean": 133.686754278084,
+          "ref_mean": 138.20161319914425,
+          "difference": 4.514858921060238,
+          "score": 84.95047026313254
+        },
+        "right_elbow": {
+          "user_mean": 126.66820066894896,
+          "ref_mean": 139.83333166804928,
+          "difference": 13.165130999100327,
+          "score": 56.116230002998904
+        },
+        "left_hip": {
+          "user_mean": 164.21364281153146,
+          "ref_mean": 156.71394229464315,
+          "difference": 7.499700516888311,
+          "score": 75.00099827703896
+        },
+        "right_hip": {
+          "user_mean": 133.20953446107575,
+          "ref_mean": 143.9249544625705,
+          "difference": 10.71542000149475,
+          "score": 64.28193332835083
+        },
+        "left_knee": {
+          "user_mean": 147.62674600812494,
+          "ref_mean": 144.45781481013356,
+          "difference": 3.168931197991384,
+          "score": 89.43689600669539
+        },
+        "right_knee": {
+          "user_mean": 116.94700625400782,
+          "ref_mean": 131.11530008409545,
+          "difference": 14.168293830087634,
+          "score": 52.772353899707895
+        },
+        "torso": {
+          "user_mean": 92.30594754490383,
+          "ref_mean": 93.45330401369148,
+          "difference": 1.147356468787649,
+          "score": 96.17547843737451
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.5699626803398132,
+          "ref_mean": 0.6504357431596361,
+          "score": 80.25631996349719
+        },
+        "hand_width": {
+          "user_mean": 0.5470618605613708,
+          "ref_mean": 0.5130594796859523,
+          "score": 96.44204514134704
+        },
+        "knee_width": {
+          "user_mean": 0.48627927899360657,
+          "ref_mean": 0.26864822864911453,
+          "score": 75.17961600305995
+        },
+        "ankle_width": {
+          "user_mean": 0.5909648537635803,
+          "ref_mean": 0.3137603563260601,
+          "score": 78.46147583296013
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 28.540679575724827,
+          "ref_mean_diff": 18.550829309831272,
+          "score": 4.864401414250574
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 32.911696269287596,
+          "ref_mean_diff": 18.754434804030538,
+          "score": 0.0
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 31.362871876347043,
+          "ref_mean_diff": 20.968968041168353,
+          "score": 0.0
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 31.702153593674918,
+          "ref_mean_diff": 21.84521860965667,
+          "score": 0.0
+        }
+      }
+    },
+    "ollama_feedback": "Super robota z ćwiczeniem pushup! Możesz być dalej pewien siebie, ale małe poprawki mogą wypunktować Twoją postawę. Najważniejsze rzeczy do zmiany to asymetria łokci i bioder - próbuj utrzymać je jak najbardziej symetrycznie. Aby to zrobić, staraj się utrzymać ciało prosto, a nie wychylaj się w jedną stronę. Sugestia: próbuj ćwiczyć pushup na powierzchni giętkiej lub pokrytej gumką, co pomoże Ci utrzymać równowagę i symetrię ruchu."
+  },
+  {
+    "video_path": "good_form\\deadlift\\deadlift_00.mp4",
+    "video_name": "deadlift_00.mp4",
+    "exercise": "deadlift",
+    "confidence": 0.9985314607620239,
+    "num_frames": 162,
+    "analysis": {
+      "overall_score": 47.93086013949154,
+      "user_frames": 162,
+      "issues": [
+        {
+          "severity": "high",
+          "message": "prawy bark: 74.5° (powinno ~47.7°, roznica 26.8°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "lewy lokiec: 113.5° (powinno ~130.0°, roznica 16.4°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "prawy lokiec: 171.8° (powinno ~135.4°, roznica 36.4°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "lewe biodro: 76.1° (powinno ~94.7°, roznica 18.5°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "prawe biodro: 62.8° (powinno ~87.1°, roznica 24.3°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "prawe kolano: 87.2° (powinno ~111.3°, roznica 24.1°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "asymetria barkow: 38.9° (powinno <15°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "asymetria lokci: 58.3° (powinno <15°)",
+          "aspect": "unknown"
+        }
+      ],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 35.664650375645834,
+          "ref_mean": 48.73770187760274,
+          "difference": 13.073051501956904,
+          "score": 56.42316166014365
+        },
+        "right_shoulder": {
+          "user_mean": 74.5454396714072,
+          "ref_mean": 47.709059537453655,
+          "difference": 26.83638013395354,
+          "score": 10.545399553488199
+        },
+        "left_elbow": {
+          "user_mean": 113.53837434018706,
+          "ref_mean": 129.96218847793202,
+          "difference": 16.423814137744955,
+          "score": 45.253952874183476
+        },
+        "right_elbow": {
+          "user_mean": 171.79471985229844,
+          "ref_mean": 135.40660183647617,
+          "difference": 36.38811801582227,
+          "score": 0.0
+        },
+        "left_hip": {
+          "user_mean": 76.13569710536142,
+          "ref_mean": 94.68005111057,
+          "difference": 18.54435400520859,
+          "score": 38.1854866493047
+        },
+        "right_hip": {
+          "user_mean": 62.81092842482545,
+          "ref_mean": 87.06785720104364,
+          "difference": 24.25692877621819,
+          "score": 19.143570745939375
+        },
+        "left_knee": {
+          "user_mean": 97.53081076371427,
+          "ref_mean": 111.3746880291424,
+          "difference": 13.843877265428134,
+          "score": 53.85374244857288
+        },
+        "right_knee": {
+          "user_mean": 87.2324008988664,
+          "ref_mean": 111.31846929154825,
+          "difference": 24.086068392681852,
+          "score": 19.713105357727155
+        },
+        "torso": {
+          "user_mean": 63.082186435467904,
+          "ref_mean": 54.64395124122306,
+          "difference": 8.438235194244847,
+          "score": 71.87254935251718
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.523941695690155,
+          "ref_mean": 0.483790152085864,
+          "score": 96.27049504340154
+        },
+        "hand_width": {
+          "user_mean": 0.38986003398895264,
+          "ref_mean": 0.38207565680153377,
+          "score": 98.94221548110875
+        },
+        "knee_width": {
+          "user_mean": 0.2860834002494812,
+          "ref_mean": 0.34472014697115827,
+          "score": 92.52150919387113
+        },
+        "ankle_width": {
+          "user_mean": 0.2357732504606247,
+          "ref_mean": 0.2747766277195247,
+          "score": 96.33785492849543
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 38.88078929576135,
+          "ref_mean_diff": 29.15719602851306,
+          "score": 0.0
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 58.25634551211141,
+          "ref_mean_diff": 28.53703931766177,
+          "score": 0.0
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 13.324768680535968,
+          "ref_mean_diff": 18.254526513342842,
+          "score": 55.58410439821344
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 11.946757594683207,
+          "ref_mean_diff": 16.680282943426562,
+          "score": 60.17747468438931
+        }
+      }
+    },
+    "ollama_feedback": "Super, że widzę dużo dobrego w twojej formie wykonania ćwiczenia! Warto podkreślić symetrię twojego ruchu. Teraz, co do barka i lokiec - nie powinno być tak wysoko, to sprawia, że kręgosłup jest zagiąty. Spróbujcie poprawić to przez wypchnięcie klatki piersiowej i wyprostowanie szyi. To pomóc Ci osiągnąć bardziej naturalny poziom ruchu i redukować ryzyko kontuzji. Pamiętaj, że ćwiczenie deadlift to ostatecznie o sprawności całego ciała, a nie tylko barka!"
+  },
+  {
+    "video_path": "good_form\\deadlift\\deadlift_01.mp4",
+    "video_name": "deadlift_01.mp4",
+    "exercise": "deadlift",
+    "confidence": 0.9938679337501526,
+    "num_frames": 67,
+    "analysis": {
+      "overall_score": 59.43699702708268,
+      "user_frames": 67,
+      "issues": [
+        {
+          "severity": "high",
+          "message": "lewy lokiec: 164.1° (powinno ~130.0°, roznica 34.1°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "prawe biodro: 102.5° (powinno ~87.1°, roznica 15.5°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "asymetria barkow: 26.9° (powinno <15°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "asymetria lokci: 42.8° (powinno <15°)",
+          "aspect": "unknown"
+        }
+      ],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 59.63326858807118,
+          "ref_mean": 48.73770187760274,
+          "difference": 10.895566710468444,
+          "score": 63.681444298438514
+        },
+        "right_shoulder": {
+          "user_mean": 32.745252346813544,
+          "ref_mean": 47.709059537453655,
+          "difference": 14.963807190640111,
+          "score": 50.12064269786629
+        },
+        "left_elbow": {
+          "user_mean": 164.06967677585115,
+          "ref_mean": 129.96218847793202,
+          "difference": 34.10748829791913,
+          "score": 0.0
+        },
+        "right_elbow": {
+          "user_mean": 121.2846167046381,
+          "ref_mean": 135.40660183647617,
+          "difference": 14.121985131838073,
+          "score": 52.92671622720641
+        },
+        "left_hip": {
+          "user_mean": 83.70111096733687,
+          "ref_mean": 94.68005111057,
+          "difference": 10.978940143233132,
+          "score": 63.40353285588955
+        },
+        "right_hip": {
+          "user_mean": 102.52416407512251,
+          "ref_mean": 87.06785720104364,
+          "difference": 15.456306874078876,
+          "score": 48.47897708640374
+        },
+        "left_knee": {
+          "user_mean": 112.3393584182685,
+          "ref_mean": 111.3746880291424,
+          "difference": 0.9646703891260984,
+          "score": 96.78443203624634
+        },
+        "right_knee": {
+          "user_mean": 124.52363538064886,
+          "ref_mean": 111.31846929154825,
+          "difference": 13.2051660891006,
+          "score": 55.982779702997995
+        },
+        "torso": {
+          "user_mean": 53.86167658167049,
+          "ref_mean": 54.64395124122306,
+          "difference": 0.78227465955257,
+          "score": 97.39241780149143
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.5416956543922424,
+          "ref_mean": 0.483790152085864,
+          "score": 94.62140584196912
+        },
+        "hand_width": {
+          "user_mean": 0.4975460171699524,
+          "ref_mean": 0.38207565680153377,
+          "score": 84.30924444592505
+        },
+        "knee_width": {
+          "user_mean": 0.3427234888076782,
+          "ref_mean": 0.34472014697115827,
+          "score": 99.74534757548123
+        },
+        "ankle_width": {
+          "user_mean": 0.2900089919567108,
+          "ref_mean": 0.2747766277195247,
+          "score": 98.56978724564563
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 26.88801624125763,
+          "ref_mean_diff": 29.15719602851306,
+          "score": 10.373279195807894
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 42.785060071213024,
+          "ref_mean_diff": 28.53703931766177,
+          "score": 0.0
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 19.102660615572585,
+          "ref_mean_diff": 18.254526513342842,
+          "score": 36.32446461475804
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 12.68565664971648,
+          "ref_mean_diff": 16.680282943426562,
+          "score": 57.7144778342784
+        }
+      }
+    },
+    "ollama_feedback": "Super, że widzę, że masz dobry start! Twoja symetria jest na wysokim poziomie, co oznacza, że obie nogi pracują w równym rytmie. Teraz, aby wypróbować swoją technikę deadliftu, warto skupić się na poprawieniu asymetrii lokci. Obserwowałem, że twoje lewe lokieć jest zbyt wysoko, co może powodować nieefektywność w pracy mięścia pleców. Spróbuj zacisnąć swoją przysiędę na 10-15 cm niżej niż obecnie, aby osiągnąć bardziej naturalny kręgosłup. To powinno pomóc Ci poprawić swój postawa i zmaksymalizować efektywność treningu!"
+  },
+  {
+    "video_path": "good_form\\deadlift\\deadlift_02.mp4",
+    "video_name": "deadlift_02.mp4",
+    "exercise": "deadlift",
+    "confidence": 0.9973043203353882,
+    "num_frames": 151,
+    "analysis": {
+      "overall_score": 65.14379046043557,
+      "user_frames": 151,
+      "issues": [
+        {
+          "severity": "medium",
+          "message": "lewy bark: 66.6° (powinno ~48.7°, roznica 17.8°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "prawy lokiec: 112.3° (powinno ~135.4°, roznica 23.1°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "prawe kolano: 127.0° (powinno ~111.3°, roznica 15.7°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "asymetria barkow: 28.4° (powinno <15°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "asymetria bioder: 21.0° (powinno <15°)",
+          "aspect": "unknown"
+        }
+      ],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 66.57727055148467,
+          "ref_mean": 48.73770187760274,
+          "difference": 17.839568673881935,
+          "score": 40.534771087060214
+        },
+        "right_shoulder": {
+          "user_mean": 38.17731117544556,
+          "ref_mean": 47.709059537453655,
+          "difference": 9.531748362008095,
+          "score": 68.22750545997302
+        },
+        "left_elbow": {
+          "user_mean": 116.53193794599908,
+          "ref_mean": 129.96218847793202,
+          "difference": 13.430250531932941,
+          "score": 55.2324982268902
+        },
+        "right_elbow": {
+          "user_mean": 112.30445458824467,
+          "ref_mean": 135.40660183647617,
+          "difference": 23.102147248231503,
+          "score": 22.992842505894984
+        },
+        "left_hip": {
+          "user_mean": 100.87251114009896,
+          "ref_mean": 94.68005111057,
+          "difference": 6.192460029528959,
+          "score": 79.35846656823679
+        },
+        "right_hip": {
+          "user_mean": 86.36318793329723,
+          "ref_mean": 87.06785720104364,
+          "difference": 0.7046692677464108,
+          "score": 97.65110244084529
+        },
+        "left_knee": {
+          "user_mean": 114.08755383314394,
+          "ref_mean": 111.3746880291424,
+          "difference": 2.712865804001538,
+          "score": 90.95711398666154
+        },
+        "right_knee": {
+          "user_mean": 127.03551537293278,
+          "ref_mean": 111.31846929154825,
+          "difference": 15.717046081384524,
+          "score": 47.60984639538493
+        },
+        "torso": {
+          "user_mean": 48.63610679819459,
+          "ref_mean": 54.64395124122306,
+          "difference": 6.007844443028468,
+          "score": 79.97385185657177
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.47324275970458984,
+          "ref_mean": 0.483790152085864,
+          "score": 99.02029788560989
+        },
+        "hand_width": {
+          "user_mean": 0.4637244939804077,
+          "ref_mean": 0.38207565680153377,
+          "score": 88.90510134929335
+        },
+        "knee_width": {
+          "user_mean": 0.4437543749809265,
+          "ref_mean": 0.34472014697115827,
+          "score": 87.36924189913618
+        },
+        "ankle_width": {
+          "user_mean": 0.3482987880706787,
+          "ref_mean": 0.2747766277195247,
+          "score": 93.09678196867146
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 28.39995937603914,
+          "ref_mean_diff": 29.15719602851306,
+          "score": 5.333468746536207
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 7.61771182792024,
+          "ref_mean_diff": 28.53703931766177,
+          "score": 74.60762724026586
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 21.023042743001863,
+          "ref_mean_diff": 18.254526513342842,
+          "score": 29.923190856660455
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 16.00478119388628,
+          "ref_mean_diff": 16.680282943426562,
+          "score": 46.65072935371239
+        }
+      }
+    },
+    "ollama_feedback": "\"Super, że widzę, że masz dobre symetryczne wyciągnięcie! Teraz, aby ci pomóc poprawić swoją technikę deadlifu, chciałbym zwrócić uwagę na twoje barki. Zauważyłem, że lewy bark jest trochę wygięty, co mogłoby wpływać na nieefektywną stabilność. Spróbuj ściągnąć go nieco bardziej w kierunku ciała. Dodatkowo, prawy lokiec jest zbyt wygięty, co może sprawić, że będziesz miał trudności z utrzymaniem równowagi. Spróbuj zmniejszyć jego wygięcie, a to pomoże Ci wzmocnić swoją stabilność i osiągnąć lepszy wynik.\""
+  },
+  {
+    "video_path": "good_form\\deadlift\\deadlift_03.mp4",
+    "video_name": "deadlift_03.mp4",
+    "exercise": "deadlift",
+    "confidence": 0.9967560172080994,
+    "num_frames": 195,
+    "analysis": {
+      "overall_score": 82.18232989809756,
+      "user_frames": 195,
+      "issues": [],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 42.76612540753444,
+          "ref_mean": 48.73770187760274,
+          "difference": 5.9715764700683,
+          "score": 80.09474509977234
+        },
+        "right_shoulder": {
+          "user_mean": 43.82822798245505,
+          "ref_mean": 47.709059537453655,
+          "difference": 3.8808315549986077,
+          "score": 87.06389481667131
+        },
+        "left_elbow": {
+          "user_mean": 139.47845569452875,
+          "ref_mean": 129.96218847793202,
+          "difference": 9.51626721659673,
+          "score": 68.27910927801089
+        },
+        "right_elbow": {
+          "user_mean": 134.2774014763867,
+          "ref_mean": 135.40660183647617,
+          "difference": 1.1292003600894702,
+          "score": 96.23599879970176
+        },
+        "left_hip": {
+          "user_mean": 95.58421518054463,
+          "ref_mean": 94.68005111057,
+          "difference": 0.9041640699746267,
+          "score": 96.98611976675124
+        },
+        "right_hip": {
+          "user_mean": 93.70486218714342,
+          "ref_mean": 87.06785720104364,
+          "difference": 6.637004986099782,
+          "score": 77.87665004633406
+        },
+        "left_knee": {
+          "user_mean": 117.11159243698057,
+          "ref_mean": 111.3746880291424,
+          "difference": 5.736904407838168,
+          "score": 80.87698530720611
+        },
+        "right_knee": {
+          "user_mean": 110.59952230979107,
+          "ref_mean": 111.31846929154825,
+          "difference": 0.7189469817571847,
+          "score": 97.60351006080938
+        },
+        "torso": {
+          "user_mean": 51.40232592605706,
+          "ref_mean": 54.64395124122306,
+          "difference": 3.2416253151659973,
+          "score": 89.19458228278
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.38867220282554626,
+          "ref_mean": 0.483790152085864,
+          "score": 91.1649009880177
+        },
+        "hand_width": {
+          "user_mean": 0.2672075629234314,
+          "ref_mean": 0.38207565680153377,
+          "score": 84.39108377030068
+        },
+        "knee_width": {
+          "user_mean": 0.34812113642692566,
+          "ref_mean": 0.34472014697115827,
+          "score": 99.56624011735468
+        },
+        "ankle_width": {
+          "user_mean": 0.2418375313282013,
+          "ref_mean": 0.2747766277195247,
+          "score": 96.90724860289441
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 12.636955597027535,
+          "ref_mean_diff": 29.15719602851306,
+          "score": 57.87681467657488
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 9.433831786309375,
+          "ref_mean_diff": 28.53703931766177,
+          "score": 68.55389404563542
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 8.467966185663999,
+          "ref_mean_diff": 18.254526513342842,
+          "score": 71.77344604778668
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 14.20368463168289,
+          "ref_mean_diff": 16.680282943426562,
+          "score": 52.654384561057036
+        }
+      }
+    },
+    "ollama_feedback": "\"Super, że symetria jest tutaj! Twoja postawa w deadlifcie jest generalnie dobrze wykonana. Jednak warto poprawić kilka aspektów. Zwróć uwagę na kształt pleców - próbuj utrzymać naturalny kręgosłup, a nie za bardzo zagiąć się. To pomoże Ci wykorzystać mięśnie grzbietu i zwiększyć siłę ćwiczenia. Ponadto, staraj się utrzymywać bar w bliskiej odległości od goleni przez cały ruch - to pozwoli Ci na lepsze wykorzystanie mięśni nóg i bioder.\""
+  },
+  {
+    "video_path": "good_form\\plank\\plank_00.mp4",
+    "video_name": "plank_00.mp4",
+    "exercise": "plank",
+    "confidence": 0.9779940247535706,
+    "num_frames": 115,
+    "analysis": {
+      "overall_score": 78.94233699703398,
+      "user_frames": 115,
+      "issues": [],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 81.75028702871296,
+          "ref_mean": 88.47030268696038,
+          "difference": 6.720015658247419,
+          "score": 77.59994780584194
+        },
+        "right_shoulder": {
+          "user_mean": 86.74858640299286,
+          "ref_mean": 90.72855457464067,
+          "difference": 3.979968171647812,
+          "score": 86.73343942784064
+        },
+        "left_elbow": {
+          "user_mean": 98.63145338051201,
+          "ref_mean": 96.4371623668591,
+          "difference": 2.194291013652915,
+          "score": 92.68569662115695
+        },
+        "right_elbow": {
+          "user_mean": 82.46548587955951,
+          "ref_mean": 94.34983693441794,
+          "difference": 11.884351054858428,
+          "score": 60.38549648380525
+        },
+        "left_hip": {
+          "user_mean": 157.13651719231208,
+          "ref_mean": 144.76269583484836,
+          "difference": 12.373821357463726,
+          "score": 58.75392880845425
+        },
+        "right_hip": {
+          "user_mean": 148.0639303426696,
+          "ref_mean": 146.71858190236995,
+          "difference": 1.3453484402996594,
+          "score": 95.51550519900114
+        },
+        "left_knee": {
+          "user_mean": 178.6508490355498,
+          "ref_mean": 166.72688817708865,
+          "difference": 11.923960858461157,
+          "score": 60.253463805129485
+        },
+        "right_knee": {
+          "user_mean": 168.17320888564075,
+          "ref_mean": 165.01622427486447,
+          "difference": 3.156984610776277,
+          "score": 89.47671796407907
+        },
+        "torso": {
+          "user_mean": 89.26454826243474,
+          "ref_mean": 91.77942224186714,
+          "difference": 2.5148739794323944,
+          "score": 91.61708673522536
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.6207787990570068,
+          "ref_mean": 0.5452579691990054,
+          "score": 90.441234978414
+        },
+        "hand_width": {
+          "user_mean": 0.2656779885292053,
+          "ref_mean": 0.30100125100734226,
+          "score": 96.77462765154591
+        },
+        "knee_width": {
+          "user_mean": 0.34980300068855286,
+          "ref_mean": 0.29872372187282886,
+          "score": 88.1829620565821
+        },
+        "ankle_width": {
+          "user_mean": 0.4004327058792114,
+          "ref_mean": 0.35060120042137366,
+          "score": 89.3146009951143
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 4.998299374279878,
+          "ref_mean_diff": 5.938776379231296,
+          "score": 83.33900208573374
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 16.165967500952476,
+          "ref_mean_diff": 16.574126089735564,
+          "score": 46.11344166349175
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 9.072586849642477,
+          "ref_mean_diff": 12.52176121590437,
+          "score": 69.75804383452508
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 10.477640149909037,
+          "ref_mean_diff": 8.491319374123986,
+          "score": 65.07453283363654
+        }
+      }
+    },
+    "ollama_feedback": "\"Wspaniała postawa! Twoje ciało wygląda prosto, od głowy do stóp. Dobra symetria to tylko jeden z aspektów, które Ci wyróżniają. Teraz, aby poprawić swoją formę, spróbuj utrzymywać neutralną pozycję głowy i nie patrzeć zbyt daleko przed siebie - wyobraź sobie że patrzysz prosto na podłogę. To pomoże Ci wzmocnić swoje mięśnie brzucha i osiągnąć lepszą kontrolę nad ciałem.\""
+  },
+  {
+    "video_path": "good_form\\plank\\plank_01.mp4",
+    "video_name": "plank_01.mp4",
+    "exercise": "plank",
+    "confidence": 0.9751591682434082,
+    "num_frames": 105,
+    "analysis": {
+      "overall_score": 86.09646790275605,
+      "user_frames": 105,
+      "issues": [],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 92.4006820607941,
+          "ref_mean": 88.47030268696038,
+          "difference": 3.9303793738337163,
+          "score": 86.89873542055429
+        },
+        "right_shoulder": {
+          "user_mean": 90.36207392094116,
+          "ref_mean": 90.72855457464067,
+          "difference": 0.36648065369951155,
+          "score": 98.77839782100163
+        },
+        "left_elbow": {
+          "user_mean": 89.04070048815954,
+          "ref_mean": 96.4371623668591,
+          "difference": 7.396461878699554,
+          "score": 75.34512707100149
+        },
+        "right_elbow": {
+          "user_mean": 104.90446644332,
+          "ref_mean": 94.34983693441794,
+          "difference": 10.554629508902067,
+          "score": 64.8179016369931
+        },
+        "left_hip": {
+          "user_mean": 144.3174931231082,
+          "ref_mean": 144.76269583484836,
+          "difference": 0.44520271174016557,
+          "score": 98.51599096086612
+        },
+        "right_hip": {
+          "user_mean": 137.70291726197618,
+          "ref_mean": 146.71858190236995,
+          "difference": 9.015664640393766,
+          "score": 69.94778453202078
+        },
+        "left_knee": {
+          "user_mean": 166.50472870086153,
+          "ref_mean": 166.72688817708865,
+          "difference": 0.2221594762271195,
+          "score": 99.25946841257627
+        },
+        "right_knee": {
+          "user_mean": 163.03154385485428,
+          "ref_mean": 165.01622427486447,
+          "difference": 1.9846804200101928,
+          "score": 93.38439859996602
+        },
+        "torso": {
+          "user_mean": 95.473073270701,
+          "ref_mean": 91.77942224186714,
+          "difference": 3.6936510288338553,
+          "score": 87.68782990388715
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.4989781081676483,
+          "ref_mean": 0.5452579691990054,
+          "score": 94.1423006386161
+        },
+        "hand_width": {
+          "user_mean": 0.2666029930114746,
+          "ref_mean": 0.30100125100734226,
+          "score": 96.85908994834406
+        },
+        "knee_width": {
+          "user_mean": 0.29582011699676514,
+          "ref_mean": 0.29872372187282886,
+          "score": 99.32825972118901
+        },
+        "ankle_width": {
+          "user_mean": 0.38802534341812134,
+          "ref_mean": 0.35060120042137366,
+          "score": 91.97511902034559
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 2.0386081398529132,
+          "ref_mean_diff": 5.938776379231296,
+          "score": 93.20463953382362
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 15.86376595516045,
+          "ref_mean_diff": 16.574126089735564,
+          "score": 47.12078014946517
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 6.614575861131975,
+          "ref_mean_diff": 12.52176121590437,
+          "score": 77.95141379622676
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 3.473184846007271,
+          "ref_mean_diff": 8.491319374123986,
+          "score": 88.42271717997576
+        }
+      }
+    },
+    "ollama_feedback": "Super! Twoja forma planka jest naprawdę dobra, szczególnie w aspekcie symetrii. To znaczy, że obie nogi wykonują ćwiczenie równomiernie i stabilnie.\n\nTeraz, aby poprawić swoją technikę, spróbuj utrzymać ciało w poziomej płaszczyźnie, tak aby torso był prostopadły do podłoża. To pomoże Ci zaangażować mięśnie brzucha i osiągnąć lepsze efekty ćwiczenia.\n\nPamiętaj, że neutralna pozycja głowy jest ważnym elementem w planku - upewnij się, że patrzysz w podłogę, a nie z góry. Dzięki temu będziesz mógł bardziej kontrolować swoją postawę i uniknąć szkodliwych skutków dla pleców."
+  },
+  {
+    "video_path": "good_form\\plank\\plank_02.mp4",
+    "video_name": "plank_02.mp4",
+    "exercise": "plank",
+    "confidence": 0.9565357565879822,
+    "num_frames": 70,
+    "analysis": {
+      "overall_score": 69.93259722271294,
+      "user_frames": 70,
+      "issues": [
+        {
+          "severity": "high",
+          "message": "prawe biodro: 178.0° (powinno ~146.7°, roznica 31.3°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "asymetria bioder: 30.8° (powinno <15°)",
+          "aspect": "unknown"
+        }
+      ],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 75.9759835942287,
+          "ref_mean": 88.47030268696038,
+          "difference": 12.494319092731686,
+          "score": 58.352269690894374
+        },
+        "right_shoulder": {
+          "user_mean": 78.34406379894354,
+          "ref_mean": 90.72855457464067,
+          "difference": 12.384490775697131,
+          "score": 58.71836408100957
+        },
+        "left_elbow": {
+          "user_mean": 96.55833939795205,
+          "ref_mean": 96.4371623668591,
+          "difference": 0.12117703109295519,
+          "score": 99.59607656302349
+        },
+        "right_elbow": {
+          "user_mean": 84.00832943606518,
+          "ref_mean": 94.34983693441794,
+          "difference": 10.341507498352755,
+          "score": 65.52830833882415
+        },
+        "left_hip": {
+          "user_mean": 147.22364396769288,
+          "ref_mean": 144.76269583484836,
+          "difference": 2.4609481328445213,
+          "score": 91.79683955718492
+        },
+        "right_hip": {
+          "user_mean": 178.04037075281033,
+          "ref_mean": 146.71858190236995,
+          "difference": 31.321788850440385,
+          "score": 0.0
+        },
+        "left_knee": {
+          "user_mean": 166.9675083028381,
+          "ref_mean": 166.72688817708865,
+          "difference": 0.24062012574944447,
+          "score": 99.19793291416852
+        },
+        "right_knee": {
+          "user_mean": 174.7564088875345,
+          "ref_mean": 165.01622427486447,
+          "difference": 9.74018461267002,
+          "score": 67.5327179577666
+        },
+        "torso": {
+          "user_mean": 79.14144927595173,
+          "ref_mean": 91.77942224186714,
+          "difference": 12.63797296591541,
+          "score": 57.873423446948635
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.5738561749458313,
+          "ref_mean": 0.5452579691990054,
+          "score": 96.38028965933142
+        },
+        "hand_width": {
+          "user_mean": 0.30048415064811707,
+          "ref_mean": 0.30100125100734226,
+          "score": 99.95278348932088
+        },
+        "knee_width": {
+          "user_mean": 0.2510949969291687,
+          "ref_mean": 0.29872372187282886,
+          "score": 88.98123734506235
+        },
+        "ankle_width": {
+          "user_mean": 0.2606727182865143,
+          "ref_mean": 0.35060120042137366,
+          "score": 80.71658271838206
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 2.3928913461558117,
+          "ref_mean_diff": 5.938776379231296,
+          "score": 92.02369551281396
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 12.550009961886868,
+          "ref_mean_diff": 16.574126089735564,
+          "score": 58.166633460377106
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 30.816726785117446,
+          "ref_mean_diff": 12.52176121590437,
+          "score": 0.0
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 7.788900584696376,
+          "ref_mean_diff": 8.491319374123986,
+          "score": 74.03699805101208
+        }
+      }
+    },
+    "ollama_feedback": "\"Super, jak widzę, masz dobre symetryczne ćwiczenie! Twoje ciało utrzymuje prosta linię od głowy do stóp. Jednakże, warto zwrócić uwagę na dwie rzeczy: twoje prawe biodro jest nieco wyższe niż lewe, co powoduje asymetrię o 30.8°. Aby to poprawić, spróbuj skracać swoją sylwetkę i utrzymywać ją prostopadłą do podłoża. Pamiętaj, aby twój tronok nie wychylał się ku górze, a Twoje mięśnie brzuszne były napięte, co pomaga utrzymać stabilność. Z powodzeniem! \""
+  },
+  {
+    "video_path": "good_form\\pushup\\pushup_00.mp4",
+    "video_name": "pushup_00.mp4",
+    "exercise": "pushup",
+    "confidence": 0.9937247633934021,
+    "num_frames": 178,
+    "analysis": {
+      "overall_score": 58.47189265999408,
+      "user_frames": 178,
+      "issues": [
+        {
+          "severity": "medium",
+          "message": "prawy bark: 39.0° (powinno ~60.5°, roznica 21.5°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "lewy lokiec: 116.8° (powinno ~138.2°, roznica 21.5°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "prawe biodro: 163.7° (powinno ~143.9°, roznica 19.7°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "lewe kolano: 170.8° (powinno ~144.5°, roznica 26.3°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "prawe kolano: 170.1° (powinno ~131.1°, roznica 39.0°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "asymetria lokci: 30.7° (powinno <15°)",
+          "aspect": "unknown"
+        }
+      ],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 52.8467629862171,
+          "ref_mean": 51.25463160633217,
+          "difference": 1.5921313798849326,
+          "score": 94.69289540038356
+        },
+        "right_shoulder": {
+          "user_mean": 39.01308495563232,
+          "ref_mean": 60.507979336788544,
+          "difference": 21.49489438115622,
+          "score": 28.35035206281259
+        },
+        "left_elbow": {
+          "user_mean": 116.75039773683065,
+          "ref_mean": 138.20161319914425,
+          "difference": 21.4512154623136,
+          "score": 28.49594845895467
+        },
+        "right_elbow": {
+          "user_mean": 139.32193934500236,
+          "ref_mean": 139.83333166804928,
+          "difference": 0.5113923230469197,
+          "score": 98.29535892317693
+        },
+        "left_hip": {
+          "user_mean": 170.62308518036073,
+          "ref_mean": 156.71394229464315,
+          "difference": 13.909142885717586,
+          "score": 53.636190380941386
+        },
+        "right_hip": {
+          "user_mean": 163.6620940959568,
+          "ref_mean": 143.9249544625705,
+          "difference": 19.737139633386306,
+          "score": 34.20953455537899
+        },
+        "left_knee": {
+          "user_mean": 170.78853136580614,
+          "ref_mean": 144.45781481013356,
+          "difference": 26.33071655567258,
+          "score": 12.230944814424728
+        },
+        "right_knee": {
+          "user_mean": 170.10380378737716,
+          "ref_mean": 131.11530008409545,
+          "difference": 38.98850370328171,
+          "score": 0.0
+        },
+        "torso": {
+          "user_mean": 80.00525761460258,
+          "ref_mean": 93.45330401369148,
+          "difference": 13.448046399088895,
+          "score": 55.17317866970368
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.6762387752532959,
+          "ref_mean": 0.6504357431596361,
+          "score": 93.66934981995814
+        },
+        "hand_width": {
+          "user_mean": 0.4489504396915436,
+          "ref_mean": 0.5130594796859523,
+          "score": 93.29173238875802
+        },
+        "knee_width": {
+          "user_mean": 0.17650866508483887,
+          "ref_mean": 0.26864822864911453,
+          "score": 89.49166791523659
+        },
+        "ankle_width": {
+          "user_mean": 0.18252840638160706,
+          "ref_mean": 0.3137603563260601,
+          "score": 89.80340307789037
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 13.833678030584784,
+          "ref_mean_diff": 18.550829309831272,
+          "score": 53.887739898050725
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 30.70248228891887,
+          "ref_mean_diff": 18.754434804030538,
+          "score": 0.0
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 6.960991084403942,
+          "ref_mean_diff": 20.968968041168353,
+          "score": 76.79669638532019
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 2.4008452593273386,
+          "ref_mean_diff": 21.84521860965667,
+          "score": 91.99718246890886
+        }
+      }
+    },
+    "ollama_feedback": "\"Super, że widzę, że masz dobre symetryczne wykonanie pushup! Teraz, aby doszło do następnej szczytu, chciałbym poprawić dwie ważne rzeczy. Pierwsza to asymetria w łokciach - spróbuj je pozycjonować bardziej równo, zwracając uwagę na stabilność ciała. Druga rzecz to kolana - próbuj je wygiąć nieco więcej, aby mogły oneładować ciężar i pomóc w stabilności. Pamiętaj, aby utrzymywać prostej linii od głowy do stóp!\""
+  },
+  {
+    "video_path": "good_form\\pushup\\pushup_01.mp4",
+    "video_name": "pushup_01.mp4",
+    "exercise": "pushup",
+    "confidence": 0.9980632662773132,
+    "num_frames": 177,
+    "analysis": {
+      "overall_score": 65.79852376760078,
+      "user_frames": 177,
+      "issues": [
+        {
+          "severity": "high",
+          "message": "lewy lokiec: 112.8° (powinno ~138.2°, roznica 25.4°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "prawy lokiec: 99.9° (powinno ~139.8°, roznica 39.9°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "lewe kolano: 164.9° (powinno ~144.5°, roznica 20.5°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "prawe kolano: 159.2° (powinno ~131.1°, roznica 28.1°)",
+          "aspect": "unknown"
+        }
+      ],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 54.26595471259,
+          "ref_mean": 51.25463160633217,
+          "difference": 3.0113231062578336,
+          "score": 89.96225631247388
+        },
+        "right_shoulder": {
+          "user_mean": 58.18755671298588,
+          "ref_mean": 60.507979336788544,
+          "difference": 2.3204226238026635,
+          "score": 92.26525792065779
+        },
+        "left_elbow": {
+          "user_mean": 112.75984522069135,
+          "ref_mean": 138.20161319914425,
+          "difference": 25.4417679784529,
+          "score": 15.194106738490332
+        },
+        "right_elbow": {
+          "user_mean": 99.92667433152728,
+          "ref_mean": 139.83333166804928,
+          "difference": 39.906657336522,
+          "score": 0.0
+        },
+        "left_hip": {
+          "user_mean": 163.77187277548924,
+          "ref_mean": 156.71394229464315,
+          "difference": 7.057930480846096,
+          "score": 76.47356506384635
+        },
+        "right_hip": {
+          "user_mean": 156.27358426271616,
+          "ref_mean": 143.9249544625705,
+          "difference": 12.348629800145659,
+          "score": 58.83790066618113
+        },
+        "left_knee": {
+          "user_mean": 164.94931558434806,
+          "ref_mean": 144.45781481013356,
+          "difference": 20.4915007742145,
+          "score": 31.694997419285
+        },
+        "right_knee": {
+          "user_mean": 159.23835949528797,
+          "ref_mean": 131.11530008409545,
+          "difference": 28.123059411192514,
+          "score": 6.256468629358281
+        },
+        "torso": {
+          "user_mean": 81.92607116796036,
+          "ref_mean": 93.45330401369148,
+          "difference": 11.52723284573112,
+          "score": 61.575890514229606
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.6551859974861145,
+          "ref_mean": 0.6504357431596361,
+          "score": 98.834547881892
+        },
+        "hand_width": {
+          "user_mean": 0.511046290397644,
+          "ref_mean": 0.5130594796859523,
+          "score": 99.78934308641595
+        },
+        "knee_width": {
+          "user_mean": 0.2846808135509491,
+          "ref_mean": 0.26864822864911453,
+          "score": 98.17151590686541
+        },
+        "ankle_width": {
+          "user_mean": 0.29046663641929626,
+          "ref_mean": 0.3137603563260601,
+          "score": 98.19010025526309
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 6.4092620067246795,
+          "ref_mean_diff": 18.550829309831272,
+          "score": 78.63579331091773
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 12.902320443053284,
+          "ref_mean_diff": 18.754434804030538,
+          "score": 56.99226518982239
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 7.57877536488559,
+          "ref_mean_diff": 20.968968041168353,
+          "score": 74.73741545038138
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 5.710956089060106,
+          "ref_mean_diff": 21.84521860965667,
+          "score": 80.96347970313298
+        }
+      }
+    },
+    "ollama_feedback": "\"Wspaniała próba! Twoja symetria jest naprawdę dobra, co widoczne jest w twoim stylu wykonania pushup. Teraz, aby poprawić swoją technikę, spróbuj się skupić na łokciach - one powinny być pod kątem 45° do ciała. Możesz to osiągnąć przez wyobrażenie sobie, że twoje ręce są utrzymywane przez wiatr i muszą być stabilne. Zwróć również uwagę na swoje kolana - prawe jest zbyt wygięte, co może prowadzić do nieprawidłowego rozwoju mięśni. Spróbuj je streścić i utrzymywać proste linie od bioder do stóp.\""
+  },
+  {
+    "video_path": "good_form\\pushup\\pushup_02.mp4",
+    "video_name": "pushup_02.mp4",
+    "exercise": "pushup",
+    "confidence": 0.9046912789344788,
+    "num_frames": 196,
+    "analysis": {
+      "overall_score": 64.34296071426975,
+      "user_frames": 196,
+      "issues": [
+        {
+          "severity": "high",
+          "message": "lewy lokiec: 103.6° (powinno ~138.2°, roznica 34.6°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "prawy lokiec: 110.0° (powinno ~139.8°, roznica 29.9°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "lewe kolano: 164.2° (powinno ~144.5°, roznica 19.7°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "prawe kolano: 164.6° (powinno ~131.1°, roznica 33.5°)",
+          "aspect": "unknown"
+        }
+      ],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 61.55927297594141,
+          "ref_mean": 51.25463160633217,
+          "difference": 10.304641369609243,
+          "score": 65.65119543463585
+        },
+        "right_shoulder": {
+          "user_mean": 60.70495893909755,
+          "ref_mean": 60.507979336788544,
+          "difference": 0.1969796023090069,
+          "score": 99.34340132563665
+        },
+        "left_elbow": {
+          "user_mean": 103.61105686292093,
+          "ref_mean": 138.20161319914425,
+          "difference": 34.590556336223315,
+          "score": 0.0
+        },
+        "right_elbow": {
+          "user_mean": 109.97182469998413,
+          "ref_mean": 139.83333166804928,
+          "difference": 29.861506968065157,
+          "score": 0.46164343978281064
+        },
+        "left_hip": {
+          "user_mean": 152.34584591884192,
+          "ref_mean": 156.71394229464315,
+          "difference": 4.36809637580123,
+          "score": 85.43967874732922
+        },
+        "right_hip": {
+          "user_mean": 151.36452544980077,
+          "ref_mean": 143.9249544625705,
+          "difference": 7.439570987230269,
+          "score": 75.20143004256576
+        },
+        "left_knee": {
+          "user_mean": 164.15273025755968,
+          "ref_mean": 144.45781481013356,
+          "difference": 19.694915447426126,
+          "score": 34.35028184191291
+        },
+        "right_knee": {
+          "user_mean": 164.62838412658522,
+          "ref_mean": 131.11530008409545,
+          "difference": 33.513084042489766,
+          "score": 0.0
+        },
+        "torso": {
+          "user_mean": 100.1695455545525,
+          "ref_mean": 93.45330401369148,
+          "difference": 6.71624154086102,
+          "score": 77.61252819712993
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.5509724617004395,
+          "ref_mean": 0.6504357431596361,
+          "score": 75.59716089211325
+        },
+        "hand_width": {
+          "user_mean": 0.3534315526485443,
+          "ref_mean": 0.5130594796859523,
+          "score": 83.29678852018165
+        },
+        "knee_width": {
+          "user_mean": 0.11857447028160095,
+          "ref_mean": 0.26864822864911453,
+          "score": 82.88438940744214
+        },
+        "ankle_width": {
+          "user_mean": 0.0699843317270279,
+          "ref_mean": 0.3137603563260601,
+          "score": 81.05883618156449
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 4.4218547133183845,
+          "ref_mean_diff": 18.550829309831272,
+          "score": 85.26048428893873
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 8.474003144451071,
+          "ref_mean_diff": 18.754434804030538,
+          "score": 71.75332285182976
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 3.6745250476402176,
+          "ref_mean_diff": 20.968968041168353,
+          "score": 87.75158317453261
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 3.549717660902953,
+          "ref_mean_diff": 21.84521860965667,
+          "score": 88.16760779699015
+        }
+      }
+    },
+    "ollama_feedback": "\"Super, że symetria jest w Twoim wykonaniu! Teraz, aby poprawić swoją formę pushup, zwróć uwagę na łokcie. Obaj są zbyt wygięci, co może powodować problemy z równowagą i stabilnością. Spróbuj je pozycjonować pod kątem 45° do ciała, a wtedy Twoje ciało będzie bardziej proste i stabilne. Pamiętaj, że to małe zmiany mogą przynieść duże efekty!\""
+  },
+  {
+    "video_path": "good_form\\pushup\\pushup_03.mp4",
+    "video_name": "pushup_03.mp4",
+    "exercise": "pushup",
+    "confidence": 0.9742913842201233,
+    "num_frames": 96,
+    "analysis": {
+      "overall_score": 53.878544833443044,
+      "user_frames": 96,
+      "issues": [
+        {
+          "severity": "medium",
+          "message": "lewy bark: 35.5° (powinno ~51.3°, roznica 15.8°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "prawe biodro: 173.9° (powinno ~143.9°, roznica 29.9°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "lewe kolano: 175.4° (powinno ~144.5°, roznica 30.9°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "prawe kolano: 177.8° (powinno ~131.1°, roznica 46.7°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "asymetria barkow: 40.1° (powinno <15°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "asymetria lokci: 41.6° (powinno <15°)",
+          "aspect": "unknown"
+        }
+      ],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 35.49378761026142,
+          "ref_mean": 51.25463160633217,
+          "difference": 15.760843996070747,
+          "score": 47.46385334643084
+        },
+        "right_shoulder": {
+          "user_mean": 75.37206489045182,
+          "ref_mean": 60.507979336788544,
+          "difference": 14.86408555366328,
+          "score": 50.45304815445573
+        },
+        "left_elbow": {
+          "user_mean": 123.9373298298384,
+          "ref_mean": 138.20161319914425,
+          "difference": 14.264283369305844,
+          "score": 52.452388768980526
+        },
+        "right_elbow": {
+          "user_mean": 136.54210671141192,
+          "ref_mean": 139.83333166804928,
+          "difference": 3.2912249566373646,
+          "score": 89.02925014454212
+        },
+        "left_hip": {
+          "user_mean": 171.1514562182659,
+          "ref_mean": 156.71394229464315,
+          "difference": 14.43751392362276,
+          "score": 51.87495358792413
+        },
+        "right_hip": {
+          "user_mean": 173.8589095728256,
+          "ref_mean": 143.9249544625705,
+          "difference": 29.933955110255113,
+          "score": 0.2201496324829577
+        },
+        "left_knee": {
+          "user_mean": 175.37815725504015,
+          "ref_mean": 144.45781481013356,
+          "difference": 30.920342444906595,
+          "score": 0.0
+        },
+        "right_knee": {
+          "user_mean": 177.83233152481702,
+          "ref_mean": 131.11530008409545,
+          "difference": 46.71703144072157,
+          "score": 0.0
+        },
+        "torso": {
+          "user_mean": 89.36572908842385,
+          "ref_mean": 93.45330401369148,
+          "difference": 4.087574925267631,
+          "score": 86.3747502491079
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.5544455051422119,
+          "ref_mean": 0.6504357431596361,
+          "score": 76.44925544480547
+        },
+        "hand_width": {
+          "user_mean": 0.5783547759056091,
+          "ref_mean": 0.5130594796859523,
+          "score": 93.16760443090435
+        },
+        "knee_width": {
+          "user_mean": 0.23273865878582,
+          "ref_mean": 0.26864822864911453,
+          "score": 95.90458571163867
+        },
+        "ankle_width": {
+          "user_mean": 0.258207768201828,
+          "ref_mean": 0.3137603563260601,
+          "score": 95.68361706640395
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 40.07086669795712,
+          "ref_mean_diff": 18.550829309831272,
+          "score": 0.0
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 41.560700754496075,
+          "ref_mean_diff": 18.754434804030538,
+          "score": 0.0
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 4.072641162348472,
+          "ref_mean_diff": 20.968968041168353,
+          "score": 86.42452945883844
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 2.8688171483949976,
+          "ref_mean_diff": 21.84521860965667,
+          "score": 90.43727617201668
+        }
+      }
+    },
+    "ollama_feedback": "\"Super, że widzę, że masz dobry start! Twoja symetria jest naprawdę dobra. Teraz, aby poprawić swoje pushup, koncentruj się na wyrównaniu swych nóg. Prawe biodro i kolano są zbyt wygięte, a lewe kolano również. Spróbuj czuć, że twoje ciało jest proste liną od głowy do stóp. Możesz spróbować także urychlić swoją sylwetkę, aby osiągnąć bardziej naturalny kształt. Pamiętaj, że każdy ma swoją drogę, a ta jest Twoja.\""
+  },
+  {
+    "video_path": "good_form\\squat\\squat_00.mp4",
+    "video_name": "squat_00.mp4",
+    "exercise": "squat",
+    "confidence": 0.9981114864349365,
+    "num_frames": 199,
+    "analysis": {
+      "overall_score": 60.42526655703881,
+      "user_frames": 199,
+      "issues": [
+        {
+          "severity": "medium",
+          "message": "lewy bark: 126.6° (powinno ~103.1°, roznica 23.5°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "prawy bark: 126.7° (powinno ~99.0°, roznica 27.7°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "lewy lokiec: 176.0° (powinno ~141.2°, roznica 34.8°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "prawy lokiec: 167.5° (powinno ~140.2°, roznica 27.3°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "prawe biodro: 74.3° (powinno ~90.1°, roznica 15.8°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "lewe kolano: 66.4° (powinno ~84.6°, roznica 18.2°)",
+          "aspect": "unknown"
+        }
+      ],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 126.60404724811539,
+          "ref_mean": 103.06210399099369,
+          "difference": 23.5419432571217,
+          "score": 21.526855809594323
+        },
+        "right_shoulder": {
+          "user_mean": 126.71848892531692,
+          "ref_mean": 98.98811733207509,
+          "difference": 27.730371593241827,
+          "score": 7.565428022527243
+        },
+        "left_elbow": {
+          "user_mean": 176.00593166959635,
+          "ref_mean": 141.1898464696902,
+          "difference": 34.816085199906155,
+          "score": 0.0
+        },
+        "right_elbow": {
+          "user_mean": 167.46361531521384,
+          "ref_mean": 140.17929593667628,
+          "difference": 27.28431937853756,
+          "score": 9.052268738208136
+        },
+        "left_hip": {
+          "user_mean": 76.07366778482296,
+          "ref_mean": 83.04590194204026,
+          "difference": 6.972234157217301,
+          "score": 76.75921947594233
+        },
+        "right_hip": {
+          "user_mean": 74.33313458798467,
+          "ref_mean": 90.14669595062229,
+          "difference": 15.813561362637614,
+          "score": 47.28812879120795
+        },
+        "left_knee": {
+          "user_mean": 66.41550052397348,
+          "ref_mean": 84.58331464623126,
+          "difference": 18.16781412225778,
+          "score": 39.44061959247407
+        },
+        "right_knee": {
+          "user_mean": 70.1627930229308,
+          "ref_mean": 84.93773206094797,
+          "difference": 14.774939038017166,
+          "score": 50.75020320660945
+        },
+        "torso": {
+          "user_mean": 38.10809304779987,
+          "ref_mean": 37.08381948796904,
+          "difference": 1.0242735598308315,
+          "score": 96.58575480056389
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.5531612634658813,
+          "ref_mean": 0.5495427892531067,
+          "score": 99.06373958519207
+        },
+        "hand_width": {
+          "user_mean": 0.23535297811031342,
+          "ref_mean": 0.39144580491752917,
+          "score": 84.6119244811979
+        },
+        "knee_width": {
+          "user_mean": 0.24633605778217316,
+          "ref_mean": 0.34931099091045653,
+          "score": 78.54726299197614
+        },
+        "ankle_width": {
+          "user_mean": 0.24423037469387054,
+          "ref_mean": 0.3861597057422695,
+          "score": 82.10209943389111
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 1.9614770220205522,
+          "ref_mean_diff": 12.048026568812352,
+          "score": 93.4617432599315
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 8.542316354382509,
+          "ref_mean_diff": 15.64584409214748,
+          "score": 71.5256121520583
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 5.072849961669958,
+          "ref_mean_diff": 11.723443905073585,
+          "score": 83.0905001277668
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 4.242548699844437,
+          "ref_mean_diff": 10.116510604560046,
+          "score": 85.85817100051855
+        }
+      }
+    },
+    "ollama_feedback": "Super, że masz tak dobrą symetrię w swoich ćwiczeniach! Teraz tylko kilka rzeczy do poprawy. Obserwowałem, że twoje ruchy barkowe są trochę nieprawidłowe - prawy bark jest zbyt wysoko i lewy lokiec zbyt stycznie. To może powodować, że nie osiągniesz pełnego zakresu ruchu w przysiadzie.\n\nSugeruję, aby wyobraź sobie, że ćwiczysz z lekkim ciężarem na plecach - to pomoże Ci osiągnąć bardziej naturalny ruch barkowy i zapobiegnie tym problemom. Pamiętaj, że symetria jest super, ale nie powinno być tak ekstremalnie wysoka!"
+  },
+  {
+    "video_path": "good_form\\squat\\squat_01.mp4",
+    "video_name": "squat_01.mp4",
+    "exercise": "squat",
+    "confidence": 0.9982945322990417,
+    "num_frames": 196,
+    "analysis": {
+      "overall_score": 53.90606173524401,
+      "user_frames": 196,
+      "issues": [
+        {
+          "severity": "medium",
+          "message": "prawy bark: 115.2° (powinno ~99.0°, roznica 16.3°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "lewy lokiec: 119.3° (powinno ~141.2°, roznica 21.9°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "lewe biodro: 58.7° (powinno ~83.0°, roznica 24.3°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "prawe biodro: 57.2° (powinno ~90.1°, roznica 33.0°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "lewe kolano: 45.1° (powinno ~84.6°, roznica 39.4°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "prawe kolano: 51.8° (powinno ~84.9°, roznica 33.1°)",
+          "aspect": "unknown"
+        }
+      ],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 101.58546880281399,
+          "ref_mean": 103.06210399099369,
+          "difference": 1.4766351881796993,
+          "score": 95.07788270606767
+        },
+        "right_shoulder": {
+          "user_mean": 115.23843928076634,
+          "ref_mean": 98.98811733207509,
+          "difference": 16.25032194869125,
+          "score": 45.83226017102916
+        },
+        "left_elbow": {
+          "user_mean": 119.33324371850938,
+          "ref_mean": 141.1898464696902,
+          "difference": 21.856602751180816,
+          "score": 27.14465749606395
+        },
+        "right_elbow": {
+          "user_mean": 134.92470270837748,
+          "ref_mean": 140.17929593667628,
+          "difference": 5.254593228298802,
+          "score": 82.484689239004
+        },
+        "left_hip": {
+          "user_mean": 58.70578591075534,
+          "ref_mean": 83.04590194204026,
+          "difference": 24.34011603128492,
+          "score": 18.866279895716932
+        },
+        "right_hip": {
+          "user_mean": 57.16524055364032,
+          "ref_mean": 90.14669595062229,
+          "difference": 32.98145539698197,
+          "score": 0.0
+        },
+        "left_knee": {
+          "user_mean": 45.143352994469396,
+          "ref_mean": 84.58331464623126,
+          "difference": 39.43996165176186,
+          "score": 0.0
+        },
+        "right_knee": {
+          "user_mean": 51.790211943073885,
+          "ref_mean": 84.93773206094797,
+          "difference": 33.14752011787408,
+          "score": 0.0
+        },
+        "torso": {
+          "user_mean": 51.05509326814438,
+          "ref_mean": 37.08381948796904,
+          "difference": 13.971273780175345,
+          "score": 53.42908739941552
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.6278881430625916,
+          "ref_mean": 0.5495427892531067,
+          "score": 79.72856813598881
+        },
+        "hand_width": {
+          "user_mean": 0.2563519775867462,
+          "ref_mean": 0.39144580491752917,
+          "score": 86.68206566815792
+        },
+        "knee_width": {
+          "user_mean": 0.2885618507862091,
+          "ref_mean": 0.34931099091045653,
+          "score": 87.34414981434817
+        },
+        "ankle_width": {
+          "user_mean": 0.3196642994880676,
+          "ref_mean": 0.3861597057422695,
+          "score": 91.61464257987042
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 13.653884414153081,
+          "ref_mean_diff": 12.048026568812352,
+          "score": 54.487051952823066
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 15.618156690159893,
+          "ref_mean_diff": 15.64584409214748,
+          "score": 47.93947769946703
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 8.289932623503077,
+          "ref_mean_diff": 11.723443905073585,
+          "score": 72.36689125498974
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 7.978396354138226,
+          "ref_mean_diff": 10.116510604560046,
+          "score": 73.40534548620592
+        }
+      }
+    },
+    "ollama_feedback": "Super, że widzę, że masz dobre symetryczne podejście do squat! Jednak warto zwrócić uwagę na kilka kwestii, które mogą poprawić Twoją technikę.\n\nPierwszym obszarem, który powinien poprawić jest pozycja prawego biodra. Chciałbym, abyś starał się osiągnąć zakres 90 stopni w dolnym punkcie squat. Aby to zrobić, spróbuj wyobrazić sobie, że Twoje prawe biodro jest wypchnięte do przodu, co pomaga w zaangażowaniu mięści nóg.\n\nDrugi obszar, który powinien poprawić to pozycja lewego kolan. Chciałbym, abyś starał się osiągnąć zakres 84-90 stopni w dolnym punkcie squat. Aby to zrobić, spróbuj wyobrazić sobie, że Twoje lewe kolano jest wypchnięte do przodu, co pomaga w zaangażowaniu mięści n"
+  },
+  {
+    "video_path": "good_form\\squat\\squat_02.mp4",
+    "video_name": "squat_02.mp4",
+    "exercise": "squat",
+    "confidence": 0.9898650050163269,
+    "num_frames": 235,
+    "analysis": {
+      "overall_score": 52.74127166007322,
+      "user_frames": 235,
+      "issues": [
+        {
+          "severity": "medium",
+          "message": "prawy bark: 78.3° (powinno ~99.0°, roznica 20.7°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "prawy lokiec: 124.5° (powinno ~140.2°, roznica 15.7°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "prawe biodro: 109.7° (powinno ~90.1°, roznica 19.6°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "lewe kolano: 122.0° (powinno ~84.6°, roznica 37.5°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "prawe kolano: 123.6° (powinno ~84.9°, roznica 38.6°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "asymetria lokci: 26.7° (powinno <15°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "asymetria bioder: 23.9° (powinno <15°)",
+          "aspect": "unknown"
+        }
+      ],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 95.92051207554974,
+          "ref_mean": 103.06210399099369,
+          "difference": 7.1415919154439536,
+          "score": 76.19469361518682
+        },
+        "right_shoulder": {
+          "user_mean": 78.25863988738936,
+          "ref_mean": 98.98811733207509,
+          "difference": 20.729477444685728,
+          "score": 30.90174185104757
+        },
+        "left_elbow": {
+          "user_mean": 143.51915762456056,
+          "ref_mean": 141.1898464696902,
+          "difference": 2.3293111548703678,
+          "score": 92.23562948376545
+        },
+        "right_elbow": {
+          "user_mean": 124.48913164836311,
+          "ref_mean": 140.17929593667628,
+          "difference": 15.69016428831317,
+          "score": 47.69945237228943
+        },
+        "left_hip": {
+          "user_mean": 88.0359343796569,
+          "ref_mean": 83.04590194204026,
+          "difference": 4.990032437616634,
+          "score": 83.3665585412779
+        },
+        "right_hip": {
+          "user_mean": 109.73033534170762,
+          "ref_mean": 90.14669595062229,
+          "difference": 19.583639391085327,
+          "score": 34.72120202971557
+        },
+        "left_knee": {
+          "user_mean": 122.03981565544679,
+          "ref_mean": 84.58331464623126,
+          "difference": 37.45650100921553,
+          "score": 0.0
+        },
+        "right_knee": {
+          "user_mean": 123.56263661735014,
+          "ref_mean": 84.93773206094797,
+          "difference": 38.62490455640217,
+          "score": 0.0
+        },
+        "torso": {
+          "user_mean": 32.759995310356516,
+          "ref_mean": 37.08381948796904,
+          "difference": 4.323824177612522,
+          "score": 85.58725274129159
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.49411705136299133,
+          "ref_mean": 0.5495427892531067,
+          "score": 85.65889341843786
+        },
+        "hand_width": {
+          "user_mean": 0.40071988105773926,
+          "ref_mean": 0.39144580491752917,
+          "score": 99.08573515560116
+        },
+        "knee_width": {
+          "user_mean": 0.4757397472858429,
+          "ref_mean": 0.34931099091045653,
+          "score": 73.66113501240302
+        },
+        "ankle_width": {
+          "user_mean": 0.6195457577705383,
+          "ref_mean": 0.3861597057422695,
+          "score": 70.56901260744868
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 17.70134120572727,
+          "ref_mean_diff": 12.048026568812352,
+          "score": 40.99552931424243
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 26.736583805175403,
+          "ref_mean_diff": 15.64584409214748,
+          "score": 10.878053982748659
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 23.891349578394742,
+          "ref_mean_diff": 11.723443905073585,
+          "score": 20.36216807201753
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 16.59463199286869,
+          "ref_mean_diff": 10.116510604560046,
+          "score": 44.684560023771034
+        }
+      }
+    },
+    "ollama_feedback": "Super effort! You're doing a great job with your squat form, and I'm proud of you for that. However, there are a few areas where we can improve to take it to the next level.\n\nFirstly, let's focus on those knees. It looks like they're not quite bending as much as they should be - we want to aim for around 80-90 degrees in the bottom position. To fix this, try imagining you're about to sit down in a chair, and your knees will naturally bend into that range.\n\nAdditionally, let's work on getting those hips into the sweet spot too. We're looking for around 80-90 degrees at the bottom of the squat as well. To achieve this, try engaging your core and keeping your back straight - it'll help you maintain good hip alignment.\n\nRemember, practice makes perfect, so don't be discouraged if it takes a few tries to get it right. Keep pushing yourself, and I'm confident you'll see improvements soon!"
+  },
+  {
+    "video_path": "good_form\\squat\\squat_03.mp4",
+    "video_name": "squat_03.mp4",
+    "exercise": "squat",
+    "confidence": 0.982831597328186,
+    "num_frames": 167,
+    "analysis": {
+      "overall_score": 56.31516311243911,
+      "user_frames": 167,
+      "issues": [
+        {
+          "severity": "medium",
+          "message": "prawy bark: 82.3° (powinno ~99.0°, roznica 16.7°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "lewy lokiec: 125.1° (powinno ~141.2°, roznica 16.1°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "lewe biodro: 101.6° (powinno ~83.0°, roznica 18.5°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "prawe biodro: 112.6° (powinno ~90.1°, roznica 22.4°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "lewe kolano: 114.1° (powinno ~84.6°, roznica 29.5°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "prawe kolano: 101.2° (powinno ~84.9°, roznica 16.3°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "rozstaw rak: wieksza niz reference (0.830 vs 0.391)",
+          "aspect": "unknown"
+        }
+      ],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 93.61897877201183,
+          "ref_mean": 103.06210399099369,
+          "difference": 9.443125218981862,
+          "score": 68.52291593672713
+        },
+        "right_shoulder": {
+          "user_mean": 82.25817705124754,
+          "ref_mean": 98.98811733207509,
+          "difference": 16.72994028082755,
+          "score": 44.233532397241504
+        },
+        "left_elbow": {
+          "user_mean": 125.12557351073843,
+          "ref_mean": 141.1898464696902,
+          "difference": 16.06427295895176,
+          "score": 46.452423470160795
+        },
+        "right_elbow": {
+          "user_mean": 138.72884265175745,
+          "ref_mean": 140.17929593667628,
+          "difference": 1.4504532849188365,
+          "score": 95.1651557169372
+        },
+        "left_hip": {
+          "user_mean": 101.5644706984767,
+          "ref_mean": 83.04590194204026,
+          "difference": 18.518568756436437,
+          "score": 38.27143747854521
+        },
+        "right_hip": {
+          "user_mean": 112.5618732442119,
+          "ref_mean": 90.14669595062229,
+          "difference": 22.415177293589608,
+          "score": 25.282742354701305
+        },
+        "left_knee": {
+          "user_mean": 114.096384868593,
+          "ref_mean": 84.58331464623126,
+          "difference": 29.513070222361748,
+          "score": 1.6230992587941695
+        },
+        "right_knee": {
+          "user_mean": 101.21396710553168,
+          "ref_mean": 84.93773206094797,
+          "difference": 16.276235044583714,
+          "score": 45.745883184720945
+        },
+        "torso": {
+          "user_mean": 31.294470033666624,
+          "ref_mean": 37.08381948796904,
+          "difference": 5.789349454302414,
+          "score": 80.70216848565862
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.5002939105033875,
+          "ref_mean": 0.5495427892531067,
+          "score": 87.25712194265412
+        },
+        "hand_width": {
+          "user_mean": 0.8302783966064453,
+          "ref_mean": 0.39144580491752917,
+          "score": 56.73863303557953
+        },
+        "knee_width": {
+          "user_mean": 0.4760940372943878,
+          "ref_mean": 0.34931099091045653,
+          "score": 73.5873258809281
+        },
+        "ankle_width": {
+          "user_mean": 0.45295751094818115,
+          "ref_mean": 0.3861597057422695,
+          "score": 91.57650876828251
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 18.69570831168533,
+          "ref_mean_diff": 12.048026568812352,
+          "score": 37.68097229438223
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 15.218688487613194,
+          "ref_mean_diff": 15.64584409214748,
+          "score": 49.27103837462269
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 11.1814171973284,
+          "ref_mean_diff": 11.723443905073585,
+          "score": 62.72860934223867
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 14.244538503212965,
+          "ref_mean_diff": 10.116510604560046,
+          "score": 52.51820498929012
+        }
+      }
+    },
+    "ollama_feedback": "Super, że widzę, że masz dobre symetryczne ruchy! Jednak, aby poprawić swoją formę squatting, musisz pochylić się nieco bardziej i dalej. Przyjrzymy się lewemu kolenu - jest on zbyt wyprostowany, co może prowadzić do niewłaściwej obciążenia nóg. Spróbuj zejść niżej w przysiadzie, a pamiętaj, aby utrzymać proste ruchy i nie krępować swego ruchu. To pomoże Ci osiągnąć lepszy zakres ruchu i bardziej zaangażować mięśnie nóg."
+  },
+  {
+    "video_path": "good_form\\squat\\squat_04.mp4",
+    "video_name": "squat_04.mp4",
+    "exercise": "squat",
+    "confidence": 0.9964117407798767,
+    "num_frames": 111,
+    "analysis": {
+      "overall_score": 71.53153640362873,
+      "user_frames": 111,
+      "issues": [
+        {
+          "severity": "high",
+          "message": "lewe kolano: 55.1° (powinno ~84.6°, roznica 29.5°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "high",
+          "message": "prawe kolano: 58.2° (powinno ~84.9°, roznica 26.7°)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "rozstaw kolan: mniejsza niz reference (0.168 vs 0.349)",
+          "aspect": "unknown"
+        },
+        {
+          "severity": "medium",
+          "message": "rozstaw kostek: mniejsza niz reference (0.141 vs 0.386)",
+          "aspect": "unknown"
+        }
+      ],
+      "joint_angles": {
+        "left_shoulder": {
+          "user_mean": 96.70642427105005,
+          "ref_mean": 103.06210399099369,
+          "difference": 6.3556797199436375,
+          "score": 78.81440093352121
+        },
+        "right_shoulder": {
+          "user_mean": 94.97350045990484,
+          "ref_mean": 98.98811733207509,
+          "difference": 4.014616872170251,
+          "score": 86.6179437594325
+        },
+        "left_elbow": {
+          "user_mean": 138.38550264968498,
+          "ref_mean": 141.1898464696902,
+          "difference": 2.804343820005215,
+          "score": 90.65218726664929
+        },
+        "right_elbow": {
+          "user_mean": 138.3727886054953,
+          "ref_mean": 140.17929593667628,
+          "difference": 1.8065073311809954,
+          "score": 93.97830889606334
+        },
+        "left_hip": {
+          "user_mean": 95.88974434417534,
+          "ref_mean": 83.04590194204026,
+          "difference": 12.843842402135081,
+          "score": 57.18719199288307
+        },
+        "right_hip": {
+          "user_mean": 98.32010165525361,
+          "ref_mean": 90.14669595062229,
+          "difference": 8.173405704631321,
+          "score": 72.7553143178956
+        },
+        "left_knee": {
+          "user_mean": 55.06292254563358,
+          "ref_mean": 84.58331464623126,
+          "difference": 29.520392100597675,
+          "score": 1.5986929980077447
+        },
+        "right_knee": {
+          "user_mean": 58.192835317694836,
+          "ref_mean": 84.93773206094797,
+          "difference": 26.74489674325313,
+          "score": 10.850344189156235
+        },
+        "torso": {
+          "user_mean": 28.877154198632688,
+          "ref_mean": 37.08381948796904,
+          "difference": 8.20666528933635,
+          "score": 72.6444490355455
+        }
+      },
+      "positions": {
+        "hip_height": {
+          "user_mean": 0.6019400358200073,
+          "ref_mean": 0.5495427892531067,
+          "score": 86.44249898691339
+        },
+        "hand_width": {
+          "user_mean": 0.21711060404777527,
+          "ref_mean": 0.39144580491752917,
+          "score": 82.81353928017086
+        },
+        "knee_width": {
+          "user_mean": 0.16831888258457184,
+          "ref_mean": 0.34931099091045653,
+          "score": 62.29396822617099
+        },
+        "ankle_width": {
+          "user_mean": 0.14060235023498535,
+          "ref_mean": 0.3861597057422695,
+          "score": 69.03415876280492
+        }
+      },
+      "symmetry": {
+        "shoulder_lr_diff": {
+          "user_mean_diff": 2.620306275767227,
+          "ref_mean_diff": 12.048026568812352,
+          "score": 91.26564574744258
+        },
+        "elbow_lr_diff": {
+          "user_mean_diff": 5.136788915122279,
+          "ref_mean_diff": 15.64584409214748,
+          "score": 82.87737028292574
+        },
+        "hip_lr_diff": {
+          "user_mean_diff": 3.1760260826896025,
+          "ref_mean_diff": 11.723443905073585,
+          "score": 89.41324639103466
+        },
+        "knee_lr_diff": {
+          "user_mean_diff": 3.96094266147867,
+          "ref_mean_diff": 10.116510604560046,
+          "score": 86.7968577950711
+        }
+      }
+    },
+    "ollama_feedback": "Wspaniała postawa w przysiadzie! Dobra symetria to Twoja mocna strona. Teraz, aby poprawić swoją technikę, warto się skupić na kolanach. Obie nogi są nieco skierowane w bok, co utrudnia ruch i niekorzystnie wpływa na mięśnie nóg. Spróbuj stworzyć bardziej pionowe konto, unosząc kolenie w dół, jakby siedziałeś na niskim krześle. To pozwoli Ci osiągnąć lepszy zakres ruchu i bardziej zaangażować mięśnie nóg."
+  }
+]

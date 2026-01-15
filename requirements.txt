@@ -1,0 +1,46 @@
+# Core ML frameworks
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.35.0
+datasets>=2.14.0
+
+# Computer Vision
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Metrics and evaluation
+scikit-learn>=1.3.0
+numpy>=1.24.0
+scipy>=1.10.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Video processing
+av>=10.0.0
+decord>=0.6.0
+
+# Pose estimation
+mediapipe>=0.10.0
+
+# MMPose (zaawansowane modele pose estimation)
+# Instalacja: pip install -U openmim && mim install mmengine mmcv mmdet mmpose
+# openmim
+# mmengine
+# mmcv>=2.0.1
+# mmdet>=3.1.0
+# mmpose>=1.1.0
+
+# Progress bars
+tqdm>=4.65.0
+
+# Config management
+pyyaml>=6.0
+
+# Ollama integration (optional - for LLM feedback)
+requests>=2.31.0
+
+# NLP evaluation metrics
+nltk>=3.8.0
+rouge-score>=0.1.2
+bert-score>=0.3.13
