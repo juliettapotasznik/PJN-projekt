@@ -58,7 +58,7 @@ PJN-projekt/
 
 ```bash
 # Sklonuj repozytorium
-git clone https://github.com/yourusername/PJN-projekt
+git clone https://github.com/your/PJN-projekt
 cd PJN-projekt
 
 # Zainstaluj zależności
@@ -89,6 +89,70 @@ python src/analyze/compare_lstm_models.py
 - `results/model_comparison.png` - 9 wykresów porównawczych + radar chart
 - `results/per_class_comparison.png` - per-class F1 + heatmap confusion matrix
 - `results/model_comparison_report.txt` - szczegółowy raport tekstowy
+
+### 4. Analiza Wideo w Czasie Rzeczywistym (Exercise Analyzer)
+
+**Główne narzędzie do analizy wideo** - rozpoznaje ćwiczenie i opcjonalnie analizuje formę wykonania.
+
+#### Klasyfikacja ćwiczenia z wideo:
+```bash
+# Podstawowa analiza - rozpoznaje ćwiczenie z wideo
+python src/lstm/excercise_analyzer.py <ścieżka_do_wideo>
+```
+
+#### Pełna analiza z oceną formy:
+```bash
+# Analiza + sprawdzenie formy + feedback od AI
+python src/lstm/excercise_analyzer.py <ścieżka_do_wideo> --analyze-form
+```
+
+**Przykłady:**
+```bash
+# Rozpoznaj ćwiczenie z pliku wideo
+python src/lstm/excercise_analyzer.py data/videos/my_squat.mp4
+
+# Pełna analiza: rozpoznanie + ocena formy + feedback Ollama
+python src/lstm/excercise_analyzer.py data/videos/my_squat.mp4 --analyze-form
+```
+
+**Co robi analyzer:**
+
+1. **Ekstrakcja Pose Landmarks** (MediaPipe):
+   - Wykrywa 33 punkty kluczowe ciała w każdej klatce
+   - Interpoluje brakujące landmarks
+   - Sprawdza widoczność kluczowych części ciała (górna/dolna)
+
+2. **Klasyfikacja LSTM (Hybrid Model)**:
+   - Używa modelu hybrid (197 cech: 65 bio + 132 raw)
+   - Rozpoznaje 1 z 6 ćwiczeń
+   - Wyświetla Top-5 predykcji z prawdopodobieństwami
+
+3. **Analiza Formy** (opcja `--analyze-form`):
+   - Porównuje z referencyjnymi wzorcami
+   - Analizuje kąty stawów (barki, łokcie, biodra, kolana)
+   - Sprawdza pozycje ciała i symetrie L/R
+   - Wystawia ocenę 0-100
+
+4. **Feedback Ollama** (opcja `--analyze-form`):
+   - Generuje naturalny feedback po polsku od "wirtualnego trenera"
+   - Używa Ollama + llama3 do interpretacji analizy biomechanicznej
+   - Podaje konkretne sugestie poprawy
+
+**Output:**
+- Raport w konsoli z:
+  - Rozpoznanym ćwiczeniem + pewność
+  - Top-5 predykcji
+  - Oceną formy (0-100)
+  - Listą problemów do poprawy
+  - Szczegółami kątów, pozycji, symetrii
+  - Feedbackiem od AI trenera
+- Plik tekstowy: `form_analysis_<nazwa_wideo>_<ćwiczenie>.txt`
+
+**Wymagania:**
+- Wytrenowany model: `models/best_improved_classifier_hybrid.pth`
+- Label encoder: `models/improved_label_encoder_hybrid.pkl`
+- Plik referencyjny (dla `--analyze-form`): `data/references/exercise_references.pkl`
+- Ollama (opcjonalnie, dla AI feedbacku): zainstalowana i uruchomiona lokalnie
 
 ## 📊 Klasyfikowane Ćwiczenia
 

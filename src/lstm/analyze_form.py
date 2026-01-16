@@ -27,7 +27,7 @@ def compare_with_reference(user_landmarks, exercise_name, reference_file='exerci
     # obliczanie metryk biomechanicznych
     user_metrics = calculate_reference_biomechanics(user_landmarks)
 
-    # Porownaj metryki
+    # porownanie metryk
     analysis = {
         'exercise_name': exercise_name,
         'user_frames': user_landmarks.shape[0],
@@ -200,12 +200,12 @@ def compare_with_reference(user_landmarks, exercise_name, reference_file='exerci
             }
             analysis['issues'].append(issue)
 
-    # === OBLICZANIE OGOLNEGO SCORE ===
+    #OBLICZANIE OGOLNEGO SCORE
 
     all_scores = joint_scores + position_scores + symmetry_scores
     analysis['overall_score'] = np.mean(all_scores) if all_scores else 0.0
 
-    # === GENEROWANIE OGOLNEGO FEEDBACKU ===
+    #  GENEROWANIE OGOLNEGO FEEDBACKU
 
     if analysis['overall_score'] >= 85:
         analysis['feedback'].append("Swietna forma! Wykonanie bardzo zblizone do wzorca.")

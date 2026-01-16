@@ -23,14 +23,6 @@ decord>=0.6.0
 # Pose estimation
 mediapipe>=0.10.0
 
-# MMPose (zaawansowane modele pose estimation)
-# Instalacja: pip install -U openmim && mim install mmengine mmcv mmdet mmpose
-# openmim
-# mmengine
-# mmcv>=2.0.1
-# mmdet>=3.1.0
-# mmpose>=1.1.0
-
 # Progress bars
 tqdm>=4.65.0
 

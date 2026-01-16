@@ -2,7 +2,7 @@
 Porównanie modeli LSTM - Raw vs Bio vs Hybrid
 
 Porównuje 3 wersje modelu:
-- Raw (132): Surowe landmarks (33 × 4)
+- Raw (132): Surowe landmarks (33 na 4)
 - Bio (65): Biomechaniczne cechy (kąty, odległości, velocities)
 - Hybrid (197): Bio + Raw (65 + 132)
 
@@ -35,12 +35,6 @@ def load_model_and_evaluate(feature_mode='hybrid', dataset_file=r'data\reference
     """
     Wczytuje wytrenowany model i oblicza wszystkie metryki ewaluacyjne
 
-    Args:
-        feature_mode: 'raw' (132), 'bio' (65), lub 'hybrid' (197)
-        dataset_file: Ścieżka do pliku z danymi treningowymi
-
-    Returns:
-        Słownik z wynikami ewaluacji lub None jeśli model nie istnieje
     """
 
     # Ścieżki do plików modelu i encodera
@@ -54,7 +48,7 @@ def load_model_and_evaluate(feature_mode='hybrid', dataset_file=r'data\reference
 
     print(f"Ewaluacja modelu: {feature_mode.upper()}")
 
-    # 1. Wczytywanie label encoder (mapowanie nazw ćwiczeń na liczby 0-5)
+    # 1. Wczytywanie label encoder (mapowanie nazw ćwiczeń na liczby)
     with open(encoder_path, 'rb') as f:
         label_encoder = pickle.load(f)
 
@@ -63,7 +57,7 @@ def load_model_and_evaluate(feature_mode='hybrid', dataset_file=r'data\reference
     features_list, labels_str = load_dataset(dataset_file, feature_mode=feature_mode)
     labels = label_encoder.transform(labels_str)
 
-    # 3. Podział na train/val (80/20) z zachowaniem proporcji klas (stratify)
+    # 3. Podział na train/val (80/20) z zachowaniem proporcji klas 
     # Używamy random_state=42 dla powtarzalności wyników
     X_train, X_val, y_train, y_val = train_test_split(
         features_list, labels, test_size=0.2, random_state=42, stratify=labels
@@ -72,11 +66,11 @@ def load_model_and_evaluate(feature_mode='hybrid', dataset_file=r'data\reference
     print(f"Val set: {len(X_val)} próbek")
 
     # 4. Przygotowanie modelu
-    input_size = features_list[0].shape[1]  # Liczba cech na klatkę (132/65/197)
+    input_size = features_list[0].shape[1]  # Liczba cech na klatkę (klatki, cechy) (132/65/197)
     num_classes = len(label_encoder.classes_)  # 6 ćwiczeń
     device = 'cuda' if torch.cuda.is_available() else 'cpu'
 
-    # Tworzenie architektury modelu ( identyczna jak podczas treningu)
+    # Tworzenie architektury modelu (identyczna jak podczas treningu)
     model = ExerciseClassifier(
         input_size=input_size,
         hidden_size=384,  # Rozmiar warstwy LSTM
@@ -87,7 +81,7 @@ def load_model_and_evaluate(feature_mode='hybrid', dataset_file=r'data\reference
 
     # Wczytywanie wytrenowanych wag
     model.load_state_dict(torch.load(model_path, map_location=device))
-    model.eval()  # Tryb ewaluacji (wyłącza dropout)
+    model.eval()  # Tryb ewaluacji (wyłączony dropout)
 
     # 5. Obliczanie rozmiaru modelu i liczby parametrów
     model_size_mb = Path(model_path).stat().st_size / (1024 * 1024)  # Rozmiar pliku w MB
@@ -97,7 +91,7 @@ def load_model_and_evaluate(feature_mode='hybrid', dataset_file=r'data\reference
     print(f"Model size: {model_size_mb:.2f} MB")
     print(f"Parameters: {num_params:,} (trainable: {num_trainable:,})")
 
-    # 6. Pomiar czasu inference (szybkości predykcji)
+    # 6. Pomiar czasu szybkości predykcji
     val_dataset = ExerciseDataset(X_val, y_val, max_frames=300, feature_mode=feature_mode)
     val_loader = DataLoader(val_dataset, batch_size=32, shuffle=False)
 
@@ -105,16 +99,16 @@ def load_model_and_evaluate(feature_mode='hybrid', dataset_file=r'data\reference
     y_true = []        # Prawdziwe etykiety
     y_pred = []        # Przewidziane etykiety
     y_proba = []       # Prawdopodobieństwa dla każdej klasy
-    inference_times = []  # Czasy predykcji
+    inference_times = []  # Czas predykcji
 
     print(f"Obliczanie predykcji.")
 
-    # Wyłączenie gradientów (tylko ewaluujemy)
+    # Wyłączenie gradientów
     with torch.no_grad():
         for landmarks, mask, labels in tqdm(val_loader, desc="Inference"):
             landmarks, mask, labels = landmarks.to(device), mask.to(device), labels.to(device)
 
-            # Pomiar czasu inference dla tego batcha
+            # Pomiar czasu szybkosci dla tego batcha
             start_time = time.time()
             outputs = model(landmarks, mask)
             inference_time = time.time() - start_time
@@ -122,7 +116,7 @@ def load_model_and_evaluate(feature_mode='hybrid', dataset_file=r'data\reference
             # Czas na jeden przykład (batch_size próbek)
             inference_times.append(inference_time / landmarks.size(0))
 
-            # Konwersja logitów na prawdopodobieństwa (softmax)
+            # Konwersja na prawdopodobieństwa 
             probabilities = torch.softmax(outputs, dim=1)
 
             # Wybór klasy z najwyższym prawdopodobieństwem
@@ -154,11 +148,11 @@ def load_model_and_evaluate(feature_mode='hybrid', dataset_file=r'data\reference
     )
 
     # Top-2 accuracy: czy prawdziwa klasa jest w top-2 przewidywaniach
-    topk_pred = np.argsort(y_proba, axis=1)[:, -2:]  # 2 najwyższe klasy
+    topk_pred = np.argsort(y_proba, axis=1)[:, -2:]  # 2 najwyższe klasy (num_samples, num_classes)
     top2_correct = np.any(topk_pred == y_true[:, None], axis=1)
     top2_acc = np.mean(top2_correct) * 100
 
-    # Średni czas inference w milisekundach
+    # Średni czas w milisekundach
     avg_inference_time = np.mean(inference_times) * 1000
 
     # Pakowanie wyników do słownika
@@ -318,7 +312,7 @@ def plot_comparison_charts(results_list, save_path='results/model_comparison.png
         ax5.text(bar.get_x() + bar.get_width()/2., bar.get_height(),
                 f'{t:.3f}ms', ha='center', va='bottom', fontsize=10, fontweight='bold')
 
-    # 6. Model Size
+    # 6. wielkosc modelu
     ax6 = fig.add_subplot(gs[1, 2])
     sizes = [r['model_size_mb'] for r in results_list]
     bars = ax6.bar(modes, sizes, color=colors, alpha=0.7)
@@ -408,10 +402,10 @@ def plot_per_class_comparison(results_list, save_path='results/per_class_compari
 
     """
 
-    print(f"\n Tworzenie wykresów porównania per-class...")
+    print(f"\n Tworzenie wykresów porównania per-class")
 
     # Pobranie nazw klas 
-    class_names = results_list[0]['class_names']  # 6 ćwiczeń
+    class_names = results_list[0]['class_names'] 
     num_classes = len(class_names)
 
     # Tworzenie figury z 2 wykresami (jeden nad drugim)

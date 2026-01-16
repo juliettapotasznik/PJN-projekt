@@ -1,25 +1,32 @@
-import pickle
-import numpy as np
-import torch
-import torch.nn as nn
-import torch.optim as optim
-from torch.utils.data import Dataset, DataLoader
-from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import LabelEncoder
-import matplotlib.pyplot as plt
-from tqdm import tqdm
-import argparse
-import os
-from extract_biomechanical_features import extract_biomechanical_features_sequence
+# Importy bibliotek standardowych
+import pickle  # Wczytywanie zapisanych datasetu i label encodera
+import numpy as np  # Operacje na tablicach numerycznych
+import torch  # Framework PyTorch do deep learningu
+import torch.nn as nn  # Moduły sieci neuronowych (LSTM, Linear, etc.)
+import torch.optim as optim  # Optymalizatory (AdamW)
+from torch.utils.data import Dataset, DataLoader  # Zarządzanie danymi treningowymi
+from sklearn.model_selection import train_test_split  # Podział train/val
+from sklearn.preprocessing import LabelEncoder  # Konwersja nazw ćwiczeń na liczby
+import matplotlib.pyplot as plt  # Rysowanie wykresów historii treningu
+from tqdm import tqdm  # Paski postępu
+import argparse  # Parsowanie argumentów z linii poleceń
+import os  # Operacje na plikach i ścieżkach
+from extract_biomechanical_features import extract_biomechanical_features_sequence  # Ekstrakcja cech bio
 
 
 class ExerciseDataset(Dataset):
+    """
+    PyTorch Dataset dla sekwencji landmarks z wideo ćwiczeń
+
+    Obsługuje wideo o różnych długościach poprzez padding do max_frames.
+    Każda sekwencja jest paddowana lub przycinana do stałej długości.
+    """
     def __init__(self, features_list, labels_list, max_frames=300, feature_mode='raw'):
         """
         Args:
-            features_list: Lista arrays z landmarkami
-            labels_list: Lista labeli
-            max_frames: Maksymalna liczba klatek
+            features_list: Lista numpy arrays (num_frames, num_features)
+            labels_list: Lista numerycznych labeli (0-5 dla 6 klas ćwiczeń)
+            max_frames: Maksymalna liczba klatek (wideo dłuższe są przycinane)
             feature_mode: 'raw' (132), 'bio' (65), 'hybrid' (197 = 65 bio + 132 raw)
         """
         self.features_list = features_list
@@ -27,111 +34,156 @@ class ExerciseDataset(Dataset):
         self.max_frames = max_frames
         self.feature_mode = feature_mode
 
-        # okresla feature_dim na podstawie pierwszej próbki
+        # Automatyczne wykrywanie liczby cech z danych (elastyczność dla różnych trybów)
         if len(features_list) > 0:
             self.feature_dim = features_list[0].shape[1]
 
     def __len__(self):
+        """Zwraca liczbę przykładów w datasecie"""
         return len(self.features_list)
 
     def __getitem__(self, idx):
-        features = self.features_list[idx]
-        label = self.labels_list[idx]
+        """
+        Pobiera pojedynczy przykład z datasetu
 
-        num_frames = features.shape[0]
+        Returns:
+            features: Tensor (max_frames, feature_dim) - sekwencja landmarks
+            mask: Tensor (max_frames,) - maska pokazująca prawdziwe klatki (1) vs padding (0)
+            label: Tensor (scalar) - label ćwiczenia (0-5)
+        """
+        features = self.features_list[idx]  # shape: (num_frames, feature_dim)
+        label = self.labels_list[idx]  # liczba 0-5
 
-        # obciecie jesli za duzo klatek
+        num_frames = features.shape[0]  # Rzeczywista liczba klatek w tym wideo
+
+        # Normalizacja długości sekwencji do max_frames
         if num_frames > self.max_frames:
+            # Wideo za długie - obcinamy końcowe klatki
             features = features[:self.max_frames]
         elif num_frames < self.max_frames:
-            # Padding dla feature_dim (działa dla wszystkich trybów)
+            # Wideo za krótkie - dodajemy padding (zera) na końcu
             padding = np.zeros((self.max_frames - num_frames, self.feature_dim))
             features = np.concatenate([features, padding], axis=0)
 
-        # tworzenie maski aby pokazac ktore klatki sa prawdziwe a ktore paddingiem
-        mask = np.ones(self.max_frames) # 1=> prawdziwa, 0 => padding
+        # Tworzenie maski attention - pokazuje modelowi które klatki są prawdziwe
+        mask = np.ones(self.max_frames)  # Domyślnie wszystkie klatki są prawdziwe (1)
         if num_frames < self.max_frames:
-            mask[num_frames:] = 0
+            mask[num_frames:] = 0  # Zaznacza paddingowane klatki jako fałszywe (0)
 
-        # konwersja na tensory
+        # Konwersja numpy arrays na PyTorch tensory
         return (
-            torch.FloatTensor(features),
-            torch.FloatTensor(mask),
-            torch.LongTensor([label])[0]
+            torch.FloatTensor(features),  # (max_frames, feature_dim)
+            torch.FloatTensor(mask),      # (max_frames,)
+            torch.LongTensor([label])[0]  # scalar
         )
 
 
 class ExerciseClassifier(nn.Module):
+    """
+    Model LSTM z mechanizmem attention do klasyfikacji ćwiczeń
+
+    Architektura:
+    1. Feature Extractor - gęste warstwy do wstępnej transformacji cech
+    2. Bidirectional LSTM - przetwarzanie sekwencji w obu kierunkach
+    3. Attention Mechanism - fokusowanie na ważnych klatkach wideo
+    4. Classifier - ostateczna klasyfikacja do jednej z 6 klas ćwiczeń
+    """
     def __init__(self, input_size=132, hidden_size=256, num_layers=2, num_classes=6, dropout=0.4):
+        """
+        Args:
+            input_size: Liczba cech wejściowych (132 raw / 65 bio / 197 hybrid)
+            hidden_size: Rozmiar ukrytego stanu LSTM (256)
+            num_layers: Liczba warstw LSTM (2)
+            num_classes: Liczba klas do klasyfikacji (6 ćwiczeń)
+            dropout: Współczynnik dropout dla regularyzacji (0.4)
+        """
+        # wywolanie konstruktora klasy nn.Module
         super(ExerciseClassifier, self).__init__()
 
         self.hidden_size = hidden_size
 
+        # === Feature Extractor ===
+        # Transformuje surowe cechy w bardziej abstrakcyjną reprezentację
         self.feature_extractor = nn.Sequential(
-            nn.Linear(input_size, 256),
-            nn.BatchNorm1d(256),
-            nn.ReLU(),
-            nn.Dropout(dropout),
-            nn.Linear(256, 256),
+            nn.Linear(input_size, 256),  # Pierwsza warstwa gęsta
+            nn.BatchNorm1d(256),         # Normalizacja batcha dla stabilności treningu
+            nn.ReLU(),                   # Aktywacja nieliniowa
+            nn.Dropout(dropout),         # Dropout zapobiega overfittingowi
+            nn.Linear(256, 256),         # Druga warstwa gęsta
             nn.BatchNorm1d(256),
             nn.ReLU(),
             nn.Dropout(dropout)
         )
 
+        # === Bidirectional LSTM ===
+        # Przetwarza sekwencję klatek w obu kierunkach (forward i backward)
         self.lstm = nn.LSTM(
-            input_size=256,
-            hidden_size=hidden_size,
-            num_layers=num_layers,
-            batch_first=True,
-            dropout=dropout,
-            bidirectional=True #dwukierunkowe
+            input_size=256,              # Wejście z feature extractora
+            hidden_size=hidden_size,     # 256 neuronów w każdym kierunku
+            num_layers=num_layers,       # 2 warstwy LSTM
+            batch_first=True,            # Format: (batch, seq, feature)
+            dropout=dropout,             # Dropout między warstwami LSTM
+            bidirectional=True           # Dwukierunkowy → output ma 512 wymiarów (256*2)
         )
 
+        # === Attention Mechanism ===
+        # Oblicza wagi attention dla każdej klatki (które klatki są ważne)
         self.attention = nn.Sequential(
-            nn.Linear(hidden_size * 2, 128), # 256 * 2 = 512 (bo bidirectional LSTM)
-            nn.Tanh(), #bo moze dac negatywna uwage
-            nn.Linear(128, 1)
+            nn.Linear(hidden_size * 2, 128),  # 512 → 128 (bo bidirectional LSTM)
+            nn.Tanh(),                         # Tanh pozwala na negatywne wagi attention
+            nn.Linear(128, 1)                  # 128 → 1 (jedna waga attention per klatka)
         )
 
+        # === Classifier ===
+        # Finalna klasyfikacja na podstawie context vectora z attention
         self.classifier = nn.Sequential(
-            nn.Linear(hidden_size * 2, 256),
+            nn.Linear(hidden_size * 2, 256),  # 512 → 256
             nn.BatchNorm1d(256),
             nn.ReLU(),
             nn.Dropout(dropout),
-            nn.Linear(256, 128),
+            nn.Linear(256, 128),              # 256 → 128
             nn.BatchNorm1d(128),
             nn.ReLU(),
             nn.Dropout(dropout),
-            nn.Linear(128, num_classes)
+            nn.Linear(128, num_classes)       # 128 → 6 (liczba klas ćwiczeń)
         )
 
     def forward(self, x, mask=None):
+        """
+        Forward pass przez model
+
+        """
         batch_size, seq_len, feat_size = x.shape
 
-        # przeksztalcenie tensora z 3D na 2D
-        x_reshaped = x.view(-1, feat_size)
-        features = self.feature_extractor(x_reshaped)
-        # przeksztalca z powrotem do 3D
-        features = features.view(batch_size, seq_len, -1)
+        # BatchNorm1d wymaga 2D inputu, więc przekształcamy 
+        x_reshaped = x.view(-1, feat_size)  # (liczba filmow * liczba klatek, liczba cech)
+        features = self.feature_extractor(x_reshaped) 
+        features = features.view(batch_size, seq_len, -1)  
 
-        lstm_out, _ = self.lstm(features)
+        # LSTM przetwarza sekwencję w obu kierunkach (forward i backward)
+        lstm_out, _ = self.lstm(features)  # ( , , 512)
 
-        attention_weights = self.attention(lstm_out)
-        # usuwanie ostatniego wymiaru
-        attention_weights = attention_weights.squeeze(-1)
+        # Obliczamy wagi attention dla każdej klatki - które klatki są najważniejsze
+        attention_weights = self.attention(lstm_out)  
+        attention_weights = attention_weights.squeeze(-1)  
 
-        # jezeli padding ustawiamy mala wartosc attention
+        # Maskowanie paddingu - paddingowane klatki dostają bardzo małą wagę (-1e9)
+        # Po softmax stają się praktycznie zerem i nie wpływają na wynik
         if mask is not None:
             attention_weights = attention_weights.masked_fill(mask == 0, -1e9)
 
-        # normalizacja, sumowanie do 1 
-        attention_weights = torch.softmax(attention_weights, dim=1)
+        # Softmax normalizuje wagi do sumy 1 - każda klatka ma swój udział w finalnej decyzji
+        attention_weights = torch.softmax(attention_weights, dim=1)  
 
-        # mnozenie macierzy dla kazdego filmu osobno
-        context = torch.bmm(attention_weights.unsqueeze(1), lstm_out).squeeze(1)
+        # Batch Matrix Multiplication - ważona suma wszystkich klatek według wag attention
+        # Wynik to "context vector" - podsumowanie całego wideo z naciskiem na ważne klatki
+        context = torch.bmm(
+            attention_weights.unsqueeze(1),  # (batch_size, 1, seq_len)
+            lstm_out                          # (batch_size, seq_len, 512)
+        ).squeeze(1)  # (batch_size, 512)
 
-        # klasyfikator
-        output = self.classifier(context)
+        # Ostateczna klasyfikacja context vectora do jednej z 6 klas ćwiczeń
+        output = self.classifier(context)  # (batch_size, num_classes)
 
         return output
 
@@ -345,9 +397,7 @@ def main():
     LEARNING_RATE = 0.0005
     DEVICE = 'cuda' if torch.cuda.is_available() else 'cpu'
 
-    print("=" * 80)
     print("TRENOWANIE MODELU LSTM - KLASYFIKACJA ĆWICZEŃ")
-    print("=" * 80)
 
     mode_descriptions = {
         'raw': 'Raw Landmarks (132)',
@@ -425,9 +475,7 @@ def main():
 
     plot_training_history(train_losses, val_losses, train_accs, val_accs)
 
-    print("\n" + "="*60)
     print("TRENOWANIE ZAKONCZONE")
-    print("="*60)
     print(f"\nNajlepsza Val Accuracy: {max(val_accs):.2f}%")
 
 if __name__ == '__main__':

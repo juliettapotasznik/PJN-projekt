@@ -16,14 +16,13 @@ from extract_biomechanical_features import extract_biomechanical_features_sequen
 def calculate_reference_biomechanics(landmarks_sequence):
     """
     Oblicza referencyjne metryki biomechaniczne z sekwencji landmarks
-    Używa extract_biomechanical_features_sequence() zamiast duplikować kod
 
     """
     num_frames = landmarks_sequence.shape[0]
 
 
     features = extract_biomechanical_features_sequence(landmarks_sequence)
-    # features.shape = (T, 65)
+    # features.shape = (, 65)
     # Kolejność cech (z extract_biomechanical_features.py):
     # 0-1: left_shoulder, right_shoulder angles
     # 2-3: left_elbow, right_elbow angles
@@ -72,6 +71,7 @@ def calculate_reference_biomechanics(landmarks_sequence):
     hip_symmetry = features[:, 15]
     knee_symmetry = features[:, 16]
 
+    # obliczanie statystyk z kazdej cechy
     return {
         'joint_angles': {
             'left_shoulder': get_stats(left_shoulder_angles),
@@ -168,14 +168,14 @@ def create_reference_dataset(landmarks_dir='reference_landmarks', output_file='e
         print(f"\n{exercise_name}:")
         print(f"  Liczba filmów: {len(landmarks_list)}")
 
-        # polaczenie wszystkich sekwencji w jedną (concatenate)
+        # polaczenie wszystkich sekwencji w jedną 
         all_landmarks = np.concatenate(landmarks_list, axis=0)
         print(f"  Łącznie klatek: {all_landmarks.shape[0]}")
 
         # obliczanie metryki referencyjnej
         ref_metrics = calculate_reference_biomechanics(all_landmarks)
 
-        # zapisanie surowe landmarks (dla wizualizacji)
+        # zapisanie surowych landmarks 
         references[exercise_name] = {
             'metrics': ref_metrics,
             'sample_landmarks': landmarks_list[0],  
@@ -188,10 +188,7 @@ def create_reference_dataset(landmarks_dir='reference_landmarks', output_file='e
     with open(output_file, 'wb') as f:
         pickle.dump(references, f)
 
-    file_size = Path(output_file).stat().st_size / 1024 / 1024
-
     print(f"\nZapisano {len(references)} cwiczen")
-    print(f"Rozmiar pliku: {file_size:.2f} MB")
 
     print("PODSUMOWANIE")
 
