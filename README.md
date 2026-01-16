@@ -58,7 +58,7 @@ PJN-projekt/
 
 ```bash
 # Sklonuj repozytorium
-git clone https://github.com/your/PJN-projekt
+git clone https://github.com/juliettapotasznik/PJN-projekt
 cd PJN-projekt
 
 # Zainstaluj zależności
