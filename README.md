@@ -92,7 +92,7 @@ python src/analyze/compare_lstm_models.py
 
 ### 4. Analiza Wideo w Czasie Rzeczywistym (Exercise Analyzer)
 
-**Główne narzędzie do analizy wideo** - rozpoznaje ćwiczenie i opcjonalnie analizuje formę wykonania.
+**Główne narzędzie do analizy wideo** - rozpoznaje ćwiczenie i analizuje formę wykonania.
 
 #### Klasyfikacja ćwiczenia z wideo:
 ```bash
@@ -161,8 +161,8 @@ System rozpoznaje **6 typów ćwiczeń fitness**:
 1. **Squat** (Przysiad)
 2. **Deadlift** (Martwy ciąg)
 3. **Push-up** (Pompka)
-4. **Pull-up** (Podciągnięcie)
-5. **Lunge** (Wykrok)
+4. **Barbell biceps curl** (Uginanie ramion ze sztangą)
+5. **Plank** (Deska)
 6. **Bench Press** (Wyciskanie na ławce)
 
 ## 🔬 Tryby Cech (Feature Modes)
@@ -230,55 +230,6 @@ Skrypt `compare_lstm_models.py` oblicza i porównuje:
 - **Deep Learning**: PyTorch (LSTM)
 - **Data Processing**: NumPy, Pandas, scikit-learn
 - **Wizualizacja**: Matplotlib, Seaborn
-
-## 📂 Wymagane Pliki
-
-Przed uruchomieniem upewnij się, że masz:
-
-1. **Dataset treningowy**: `data/references/exercise_references.pkl`
-   - Zawiera landmarks MediaPipe dla wszystkich 6 ćwiczeń
-   - Format: Lista par (features, labels)
-
-2. **Po wytrenowaniu modeli** powstają pliki:
-   - `best_improved_classifier_raw.pth` - wagi modelu RAW
-   - `best_improved_classifier_bio.pth` - wagi modelu BIO
-   - `best_improved_classifier_hybrid.pth` - wagi modelu HYBRID
-   - `improved_label_encoder_*.pkl` - mapowanie nazw ćwiczeń na numery
-
-## 📊 Przykładowe Wyniki
-
-Po uruchomieniu `compare_lstm_models.py` otrzymasz:
-
-### Tabela Porównawcza (w konsoli)
-```
-═══════════════════════════════════════════════════════════════════════
-                    PORÓWNANIE MODELI LSTM
-═══════════════════════════════════════════════════════════════════════
-
-Feature Mode    Overall Acc    Macro F1    Top-2 Acc    Top-3 Acc
-────────────────────────────────────────────────────────────────────────
-Raw (132)          XX.XX%       0.XXXX      XX.XX%       XX.XX%
-Bio (65)           XX.XX%       0.XXXX      XX.XX%       XX.XX%
-Hybrid (197)       XX.XX%       0.XXXX      XX.XX%       XX.XX%
-```
-
-### Wykresy Wizualizacyjne
-
-**`results/model_comparison.png`** zawiera:
-1. Overall Accuracy (Bar chart)
-2. Macro F1 Score (Bar chart)
-3. Top-2/Top-3 Accuracy (Bar chart)
-4. Per-class Precision (Bar chart)
-5. Per-class Recall (Bar chart)
-6. Per-class F1 (Bar chart)
-7. Confusion Matrix dla RAW
-8. Confusion Matrix dla BIO
-9. Confusion Matrix dla HYBRID
-10. **Radar Chart** - normalizowane metryki (łatwe porównanie)
-
-**`results/per_class_comparison.png`** zawiera:
-1. Per-class F1 comparison (grouped bar chart dla 6 ćwiczeń)
-2. Confusion matrix heatmap (dla najlepszego modelu)
 
 ## 🙏 Podziękowania
 
